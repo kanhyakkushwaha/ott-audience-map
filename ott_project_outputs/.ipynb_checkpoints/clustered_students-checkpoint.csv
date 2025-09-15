@@ -1,0 +1,1001 @@
+student_id,movie_genre_top1,series_genre_top1,ott_top1,content_lang_top1,binge_freq_per_week,screen_time_movies_series_hours_per_week,cluster_km,cluster_name
+SNU1000,Comedy,Drama,Prime Video,Hindi,0,9,1,Netflix Drama Lovers
+SNU1001,Horror,Teen,JioCinema,Other,1,8,1,Netflix Drama Lovers
+SNU1002,Drama,Sitcom,Netflix,Hindi,1,3,0,YouTube Drama Lovers
+SNU1003,Comedy,Sitcom,Netflix,Telugu,0,9,1,Netflix Drama Lovers
+SNU1004,Crime,Historical,Prime Video,Hindi,0,5,0,YouTube Drama Lovers
+SNU1005,Action,Historical,Disney+ Hotstar,Hindi,0,2,0,YouTube Drama Lovers
+SNU1006,Romance,Sitcom,SonyLIV,Bengali,1,0,0,YouTube Drama Lovers
+SNU1007,Biopic,Historical,ZEE5,Marathi,3,4,0,YouTube Drama Lovers
+SNU1008,Drama,Sitcom,Netflix,English,2,9,1,Netflix Drama Lovers
+SNU1009,Action,Drama,Netflix,Other,1,0,0,YouTube Drama Lovers
+SNU1010,Action,Crime,Netflix,Tamil,1,4,0,YouTube Drama Lovers
+SNU1011,Comedy,Teen,YouTube,English,1,2,0,YouTube Drama Lovers
+SNU1012,Animation,K-Drama,JioCinema,Malayalam,1,7,0,YouTube Drama Lovers
+SNU1013,Comedy,Fantasy,Disney+ Hotstar,Hindi,1,7,1,Netflix Drama Lovers
+SNU1014,Drama,Crime,Netflix,English,2,13,1,Netflix Drama Lovers
+SNU1015,Drama,Drama,Netflix,English,5,5,0,YouTube Drama Lovers
+SNU1016,Animation,Anime,YouTube,Malayalam,1,2,0,YouTube Drama Lovers
+SNU1017,Biopic,Sitcom,YouTube,Hindi,1,0,0,YouTube Drama Lovers
+SNU1018,Comedy,Anime,Netflix,English,2,7,1,Netflix Drama Lovers
+SNU1019,Drama,Drama,Netflix,Hindi,1,1,0,YouTube Drama Lovers
+SNU1020,Sci-Fi,Drama,Netflix,English,2,12,1,Netflix Drama Lovers
+SNU1021,Romance,Sitcom,Netflix,Hindi,2,11,1,Netflix Drama Lovers
+SNU1022,Animation,Sitcom,YouTube,English,2,0,0,YouTube Drama Lovers
+SNU1023,Drama,Drama,Disney+ Hotstar,English,1,4,0,YouTube Drama Lovers
+SNU1024,Drama,Anime,Netflix,Malayalam,1,8,1,Netflix Drama Lovers
+SNU1025,Action,Historical,Prime Video,Malayalam,2,13,1,Netflix Drama Lovers
+SNU1026,Romance,Fantasy,Netflix,Malayalam,2,9,1,Netflix Drama Lovers
+SNU1027,Drama,Sitcom,Netflix,Bengali,1,5,0,YouTube Drama Lovers
+SNU1028,Action,K-Drama,JioCinema,English,4,3,0,YouTube Drama Lovers
+SNU1029,Drama,Anime,Netflix,English,4,4,0,YouTube Drama Lovers
+SNU1030,Action,Drama,Prime Video,English,0,3,0,YouTube Drama Lovers
+SNU1031,Sci-Fi,K-Drama,SonyLIV,English,0,5,0,YouTube Drama Lovers
+SNU1032,Action,K-Drama,SonyLIV,Other,3,2,0,YouTube Drama Lovers
+SNU1033,Romance,Anime,Netflix,Bengali,1,11,1,Netflix Drama Lovers
+SNU1034,Animation,Historical,Disney+ Hotstar,Hindi,4,7,0,YouTube Drama Lovers
+SNU1035,Biopic,Crime,YouTube,Hindi,3,1,0,YouTube Drama Lovers
+SNU1036,Biopic,Teen,YouTube,English,0,2,0,YouTube Drama Lovers
+SNU1037,Crime,Historical,Prime Video,Hindi,0,8,1,Netflix Drama Lovers
+SNU1038,Action,Sitcom,Netflix,English,2,5,0,YouTube Drama Lovers
+SNU1039,Comedy,Sitcom,Netflix,Hindi,3,8,1,Netflix Drama Lovers
+SNU1040,Documentary,Teen,YouTube,English,0,0,0,YouTube Drama Lovers
+SNU1041,Drama,Drama,Netflix,Hindi,2,14,1,Netflix Drama Lovers
+SNU1042,Thriller,Anime,ZEE5,English,1,0,0,YouTube Drama Lovers
+SNU1043,Comedy,Drama,Netflix,English,2,8,1,Netflix Drama Lovers
+SNU1044,Action,Fantasy,Netflix,English,2,8,1,Netflix Drama Lovers
+SNU1045,Crime,Drama,Prime Video,Marathi,5,11,1,Netflix Drama Lovers
+SNU1046,Action,Fantasy,Netflix,Hindi,2,4,0,YouTube Drama Lovers
+SNU1047,Action,Drama,Prime Video,English,2,5,0,YouTube Drama Lovers
+SNU1048,Drama,Sitcom,Netflix,Bengali,2,9,1,Netflix Drama Lovers
+SNU1049,Drama,Drama,Prime Video,Hindi,1,7,1,Netflix Drama Lovers
+SNU1050,Romance,Fantasy,Netflix,Hindi,1,4,0,YouTube Drama Lovers
+SNU1051,Crime,Crime,Prime Video,English,1,11,1,Netflix Drama Lovers
+SNU1052,Sci-Fi,Fantasy,Netflix,English,3,12,1,Netflix Drama Lovers
+SNU1053,Sci-Fi,Fantasy,Netflix,English,3,16,1,Netflix Drama Lovers
+SNU1054,Drama,Anime,JioCinema,English,2,4,0,YouTube Drama Lovers
+SNU1055,Action,Crime,Netflix,English,0,5,1,Netflix Drama Lovers
+SNU1056,Action,K-Drama,ZEE5,Kannada,4,5,0,YouTube Drama Lovers
+SNU1057,Comedy,Historical,Prime Video,Hindi,0,13,1,Netflix Drama Lovers
+SNU1058,Action,Historical,Prime Video,English,4,10,1,Netflix Drama Lovers
+SNU1059,Sci-Fi,Drama,Netflix,Other,0,6,1,Netflix Drama Lovers
+SNU1060,Animation,Crime,YouTube,English,3,2,0,YouTube Drama Lovers
+SNU1061,Action,Sitcom,Disney+ Hotstar,English,3,11,1,Netflix Drama Lovers
+SNU1062,Drama,Historical,Disney+ Hotstar,Hindi,1,0,0,YouTube Drama Lovers
+SNU1063,Comedy,Sitcom,YouTube,Marathi,4,5,0,YouTube Drama Lovers
+SNU1064,Drama,Fantasy,SonyLIV,English,0,8,1,Netflix Drama Lovers
+SNU1065,Action,Fantasy,ZEE5,Hindi,4,2,0,YouTube Drama Lovers
+SNU1066,Drama,Historical,Prime Video,Malayalam,7,3,0,YouTube Drama Lovers
+SNU1067,Romance,K-Drama,ZEE5,Malayalam,1,3,0,YouTube Drama Lovers
+SNU1068,Drama,Sitcom,Netflix,Hindi,2,9,1,Netflix Drama Lovers
+SNU1069,Drama,Drama,Prime Video,Hindi,5,13,1,Netflix Drama Lovers
+SNU1070,Drama,Drama,Disney+ Hotstar,Hindi,2,11,1,Netflix Drama Lovers
+SNU1071,Animation,Anime,YouTube,Telugu,0,4,0,YouTube Drama Lovers
+SNU1072,Romance,Sitcom,Netflix,English,1,0,0,YouTube Drama Lovers
+SNU1073,Action,Drama,Disney+ Hotstar,English,3,12,1,Netflix Drama Lovers
+SNU1074,Biopic,Fantasy,ZEE5,English,0,0,0,YouTube Drama Lovers
+SNU1075,Drama,Sitcom,Netflix,English,1,5,1,Netflix Drama Lovers
+SNU1076,Drama,Drama,Disney+ Hotstar,Hindi,0,3,0,YouTube Drama Lovers
+SNU1077,Comedy,Sitcom,YouTube,English,1,3,0,YouTube Drama Lovers
+SNU1078,Action,Fantasy,Disney+ Hotstar,Tamil,0,7,1,Netflix Drama Lovers
+SNU1079,Animation,K-Drama,YouTube,English,2,0,0,YouTube Drama Lovers
+SNU1080,Comedy,Drama,Netflix,English,0,4,0,YouTube Drama Lovers
+SNU1081,Comedy,Anime,YouTube,Telugu,1,2,0,YouTube Drama Lovers
+SNU1082,Crime,Drama,Prime Video,English,0,4,0,YouTube Drama Lovers
+SNU1083,Action,Fantasy,Disney+ Hotstar,Other,1,0,0,YouTube Drama Lovers
+SNU1084,Drama,Drama,Netflix,English,0,4,0,YouTube Drama Lovers
+SNU1085,Documentary,K-Drama,YouTube,English,1,1,0,YouTube Drama Lovers
+SNU1086,Comedy,Sitcom,Prime Video,Kannada,1,10,1,Netflix Drama Lovers
+SNU1087,Action,Historical,Disney+ Hotstar,Telugu,0,4,0,YouTube Drama Lovers
+SNU1088,Comedy,Sitcom,Netflix,English,0,1,0,YouTube Drama Lovers
+SNU1089,Drama,Fantasy,Disney+ Hotstar,Hindi,0,7,1,Netflix Drama Lovers
+SNU1090,Drama,Drama,Netflix,Other,2,12,1,Netflix Drama Lovers
+SNU1091,Action,Fantasy,Disney+ Hotstar,English,3,7,0,YouTube Drama Lovers
+SNU1092,Documentary,Sitcom,JioCinema,English,0,5,0,YouTube Drama Lovers
+SNU1093,Documentary,Anime,YouTube,English,0,10,1,Netflix Drama Lovers
+SNU1094,Action,Crime,Netflix,Hindi,2,6,0,YouTube Drama Lovers
+SNU1095,Drama,Crime,Prime Video,Tamil,1,13,1,Netflix Drama Lovers
+SNU1096,Animation,K-Drama,YouTube,Marathi,1,4,0,YouTube Drama Lovers
+SNU1097,Drama,Fantasy,Netflix,Hindi,3,10,1,Netflix Drama Lovers
+SNU1098,Drama,Crime,Netflix,English,3,13,1,Netflix Drama Lovers
+SNU1099,Drama,Crime,Netflix,Tamil,3,6,0,YouTube Drama Lovers
+SNU1100,Drama,Anime,Netflix,Hindi,1,8,1,Netflix Drama Lovers
+SNU1101,Drama,Sitcom,Disney+ Hotstar,Marathi,4,14,1,Netflix Drama Lovers
+SNU1102,Comedy,Fantasy,Disney+ Hotstar,Tamil,3,4,0,YouTube Drama Lovers
+SNU1103,Action,Historical,Disney+ Hotstar,English,1,8,1,Netflix Drama Lovers
+SNU1104,Comedy,Sitcom,Netflix,Marathi,1,6,1,Netflix Drama Lovers
+SNU1105,Comedy,Drama,Netflix,English,1,14,1,Netflix Drama Lovers
+SNU1106,Action,Teen,SonyLIV,Hindi,1,0,0,YouTube Drama Lovers
+SNU1107,Action,Historical,ZEE5,English,0,6,1,Netflix Drama Lovers
+SNU1108,Action,Anime,ZEE5,Hindi,0,0,0,YouTube Drama Lovers
+SNU1109,Documentary,Sitcom,YouTube,English,2,6,0,YouTube Drama Lovers
+SNU1110,Animation,K-Drama,YouTube,English,2,5,0,YouTube Drama Lovers
+SNU1111,Biopic,Sitcom,SonyLIV,Malayalam,5,2,0,YouTube Drama Lovers
+SNU1112,Drama,Historical,Disney+ Hotstar,Hindi,1,7,1,Netflix Drama Lovers
+SNU1113,Comedy,Drama,Disney+ Hotstar,Other,4,4,0,YouTube Drama Lovers
+SNU1114,Drama,Historical,Prime Video,Hindi,2,9,1,Netflix Drama Lovers
+SNU1115,Action,Anime,JioCinema,Hindi,2,7,0,YouTube Drama Lovers
+SNU1116,Action,Sitcom,Netflix,Telugu,2,8,1,Netflix Drama Lovers
+SNU1117,Thriller,Crime,ZEE5,Hindi,3,0,0,YouTube Drama Lovers
+SNU1118,Romance,Sitcom,Netflix,English,4,7,0,YouTube Drama Lovers
+SNU1119,Comedy,Sitcom,Netflix,Tamil,0,13,1,Netflix Drama Lovers
+SNU1120,Drama,Drama,Netflix,Tamil,1,19,1,Netflix Drama Lovers
+SNU1121,Animation,Anime,YouTube,English,2,3,0,YouTube Drama Lovers
+SNU1122,Action,Drama,Netflix,Kannada,3,7,1,Netflix Drama Lovers
+SNU1123,Horror,Teen,ZEE5,Hindi,1,6,0,YouTube Drama Lovers
+SNU1124,Action,Fantasy,Netflix,Other,0,6,1,Netflix Drama Lovers
+SNU1125,Comedy,Sitcom,Netflix,Tamil,2,17,1,Netflix Drama Lovers
+SNU1126,Drama,Anime,Netflix,English,0,11,1,Netflix Drama Lovers
+SNU1127,Action,Sitcom,ZEE5,Bengali,1,1,0,YouTube Drama Lovers
+SNU1128,Comedy,Anime,ZEE5,Kannada,3,0,0,YouTube Drama Lovers
+SNU1129,Biopic,Anime,ZEE5,English,3,3,0,YouTube Drama Lovers
+SNU1130,Drama,Crime,Netflix,English,0,13,1,Netflix Drama Lovers
+SNU1131,Romance,Anime,JioCinema,Hindi,2,2,0,YouTube Drama Lovers
+SNU1132,Crime,Crime,Prime Video,Malayalam,2,13,1,Netflix Drama Lovers
+SNU1133,Crime,Drama,Prime Video,Hindi,2,9,1,Netflix Drama Lovers
+SNU1134,Comedy,Historical,Prime Video,English,2,18,1,Netflix Drama Lovers
+SNU1135,Comedy,Drama,Netflix,English,2,5,0,YouTube Drama Lovers
+SNU1136,Drama,Sitcom,Prime Video,Tamil,1,7,1,Netflix Drama Lovers
+SNU1137,Sci-Fi,Fantasy,Netflix,English,6,4,0,YouTube Drama Lovers
+SNU1138,Comedy,Fantasy,Netflix,English,1,7,1,Netflix Drama Lovers
+SNU1139,Sci-Fi,Fantasy,Netflix,Kannada,1,5,0,YouTube Drama Lovers
+SNU1140,Crime,Crime,Prime Video,English,4,13,1,Netflix Drama Lovers
+SNU1141,Action,Fantasy,Netflix,Hindi,1,10,1,Netflix Drama Lovers
+SNU1142,Action,Sitcom,Prime Video,English,3,7,0,YouTube Drama Lovers
+SNU1143,Comedy,Historical,Prime Video,Malayalam,1,8,1,Netflix Drama Lovers
+SNU1144,Animation,Crime,YouTube,Hindi,4,2,0,YouTube Drama Lovers
+SNU1145,Drama,Sitcom,Netflix,English,1,10,1,Netflix Drama Lovers
+SNU1146,Drama,Sitcom,Disney+ Hotstar,Other,2,1,0,YouTube Drama Lovers
+SNU1147,Drama,Historical,SonyLIV,Hindi,1,6,0,YouTube Drama Lovers
+SNU1148,Drama,Sitcom,Netflix,Hindi,0,7,1,Netflix Drama Lovers
+SNU1149,Drama,Sitcom,Netflix,Kannada,1,8,1,Netflix Drama Lovers
+SNU1150,Biopic,Sitcom,YouTube,Telugu,1,7,1,Netflix Drama Lovers
+SNU1151,Action,Historical,Prime Video,Malayalam,3,11,1,Netflix Drama Lovers
+SNU1152,Action,Historical,Disney+ Hotstar,Kannada,2,6,0,YouTube Drama Lovers
+SNU1153,Action,Sitcom,Netflix,Kannada,2,7,1,Netflix Drama Lovers
+SNU1154,Drama,Fantasy,Netflix,Other,0,9,1,Netflix Drama Lovers
+SNU1155,Drama,Anime,YouTube,English,1,4,0,YouTube Drama Lovers
+SNU1156,Drama,Teen,JioCinema,English,3,0,0,YouTube Drama Lovers
+SNU1157,Drama,Drama,Netflix,Hindi,1,8,1,Netflix Drama Lovers
+SNU1158,Documentary,Crime,YouTube,Other,0,10,1,Netflix Drama Lovers
+SNU1159,Romance,Drama,Netflix,English,1,14,1,Netflix Drama Lovers
+SNU1160,Action,Sitcom,Disney+ Hotstar,English,2,8,1,Netflix Drama Lovers
+SNU1161,Documentary,Fantasy,ZEE5,Hindi,0,6,0,YouTube Drama Lovers
+SNU1162,Sci-Fi,Drama,Netflix,Hindi,3,8,1,Netflix Drama Lovers
+SNU1163,Comedy,Drama,Netflix,English,1,0,0,YouTube Drama Lovers
+SNU1164,Comedy,Drama,Disney+ Hotstar,English,0,5,0,YouTube Drama Lovers
+SNU1165,Horror,Crime,JioCinema,Marathi,0,0,0,YouTube Drama Lovers
+SNU1166,Biopic,Sitcom,Prime Video,Tamil,2,13,1,Netflix Drama Lovers
+SNU1167,Crime,Crime,Prime Video,Tamil,0,8,1,Netflix Drama Lovers
+SNU1168,Drama,Drama,Netflix,Malayalam,0,10,1,Netflix Drama Lovers
+SNU1169,Action,Fantasy,Disney+ Hotstar,Tamil,2,1,0,YouTube Drama Lovers
+SNU1170,Drama,Drama,Disney+ Hotstar,English,0,2,0,YouTube Drama Lovers
+SNU1171,Comedy,Anime,YouTube,English,1,0,0,YouTube Drama Lovers
+SNU1172,Animation,Sitcom,ZEE5,Malayalam,2,8,1,Netflix Drama Lovers
+SNU1173,Horror,Anime,SonyLIV,English,2,3,0,YouTube Drama Lovers
+SNU1174,Comedy,Drama,Disney+ Hotstar,English,2,5,0,YouTube Drama Lovers
+SNU1175,Action,Sitcom,Prime Video,English,1,6,1,Netflix Drama Lovers
+SNU1176,Drama,Fantasy,Disney+ Hotstar,Other,1,8,1,Netflix Drama Lovers
+SNU1177,Sci-Fi,Sitcom,Netflix,English,0,5,1,Netflix Drama Lovers
+SNU1178,Comedy,Sitcom,Netflix,Kannada,1,14,1,Netflix Drama Lovers
+SNU1179,Drama,Drama,Netflix,Tamil,3,11,1,Netflix Drama Lovers
+SNU1180,Biopic,Historical,Disney+ Hotstar,English,1,6,0,YouTube Drama Lovers
+SNU1181,Drama,Sitcom,Netflix,Marathi,1,8,1,Netflix Drama Lovers
+SNU1182,Drama,Anime,Netflix,Other,0,8,1,Netflix Drama Lovers
+SNU1183,Animation,K-Drama,YouTube,Hindi,1,5,0,YouTube Drama Lovers
+SNU1184,Comedy,Crime,Netflix,English,2,5,0,YouTube Drama Lovers
+SNU1185,Documentary,Anime,YouTube,Kannada,3,11,1,Netflix Drama Lovers
+SNU1186,Comedy,Sitcom,YouTube,Marathi,2,0,0,YouTube Drama Lovers
+SNU1187,Drama,Drama,Disney+ Hotstar,Other,0,10,1,Netflix Drama Lovers
+SNU1188,Documentary,Crime,ZEE5,Malayalam,4,8,0,YouTube Drama Lovers
+SNU1189,Biopic,Anime,YouTube,English,1,0,0,YouTube Drama Lovers
+SNU1190,Action,Crime,Prime Video,English,2,1,0,YouTube Drama Lovers
+SNU1191,Action,Historical,Prime Video,Hindi,2,6,0,YouTube Drama Lovers
+SNU1192,Comedy,Crime,Prime Video,Hindi,0,3,0,YouTube Drama Lovers
+SNU1193,Crime,Crime,Prime Video,Hindi,4,1,0,YouTube Drama Lovers
+SNU1194,Drama,Crime,Netflix,Malayalam,2,7,1,Netflix Drama Lovers
+SNU1195,Comedy,Drama,Netflix,English,2,10,1,Netflix Drama Lovers
+SNU1196,Romance,Crime,Netflix,English,1,10,1,Netflix Drama Lovers
+SNU1197,Comedy,Crime,Netflix,English,1,4,0,YouTube Drama Lovers
+SNU1198,Romance,K-Drama,ZEE5,Kannada,1,5,0,YouTube Drama Lovers
+SNU1199,Biopic,Sitcom,Disney+ Hotstar,English,0,4,0,YouTube Drama Lovers
+SNU1200,Action,Drama,Disney+ Hotstar,Marathi,1,1,0,YouTube Drama Lovers
+SNU1201,Animation,Anime,YouTube,English,2,7,0,YouTube Drama Lovers
+SNU1202,Romance,Fantasy,Netflix,English,0,8,1,Netflix Drama Lovers
+SNU1203,Action,Historical,Disney+ Hotstar,English,3,3,0,YouTube Drama Lovers
+SNU1204,Action,Fantasy,Disney+ Hotstar,Tamil,2,5,0,YouTube Drama Lovers
+SNU1205,Drama,Historical,Disney+ Hotstar,English,1,1,0,YouTube Drama Lovers
+SNU1206,Drama,Sitcom,Netflix,English,1,5,1,Netflix Drama Lovers
+SNU1207,Comedy,Drama,Prime Video,Hindi,1,10,1,Netflix Drama Lovers
+SNU1208,Animation,Drama,Disney+ Hotstar,Hindi,2,6,0,YouTube Drama Lovers
+SNU1209,Romance,Drama,Netflix,Hindi,0,8,1,Netflix Drama Lovers
+SNU1210,Biopic,Crime,Prime Video,Bengali,2,3,0,YouTube Drama Lovers
+SNU1211,Animation,Historical,ZEE5,English,1,2,0,YouTube Drama Lovers
+SNU1212,Action,Fantasy,Netflix,Hindi,1,5,0,YouTube Drama Lovers
+SNU1213,Drama,Historical,Prime Video,Hindi,2,3,0,YouTube Drama Lovers
+SNU1214,Documentary,Anime,YouTube,Hindi,1,0,0,YouTube Drama Lovers
+SNU1215,Crime,Drama,Prime Video,Hindi,1,8,1,Netflix Drama Lovers
+SNU1216,Action,Sitcom,Netflix,English,0,10,1,Netflix Drama Lovers
+SNU1217,Action,Historical,Disney+ Hotstar,Hindi,0,4,0,YouTube Drama Lovers
+SNU1218,Biopic,Teen,YouTube,Other,2,7,0,YouTube Drama Lovers
+SNU1219,Drama,Fantasy,Netflix,English,3,0,0,YouTube Drama Lovers
+SNU1220,Documentary,Sitcom,YouTube,Hindi,1,0,0,YouTube Drama Lovers
+SNU1221,Comedy,Fantasy,Netflix,Hindi,1,9,1,Netflix Drama Lovers
+SNU1222,Drama,Fantasy,Netflix,English,0,11,1,Netflix Drama Lovers
+SNU1223,Drama,Historical,Disney+ Hotstar,English,0,10,1,Netflix Drama Lovers
+SNU1224,Biopic,Drama,Disney+ Hotstar,Telugu,2,0,0,YouTube Drama Lovers
+SNU1225,Comedy,Anime,Netflix,English,0,18,1,Netflix Drama Lovers
+SNU1226,Biopic,Drama,Prime Video,Bengali,0,1,0,YouTube Drama Lovers
+SNU1227,Comedy,Sitcom,YouTube,English,0,8,1,Netflix Drama Lovers
+SNU1228,Drama,Drama,Prime Video,Hindi,1,10,1,Netflix Drama Lovers
+SNU1229,Comedy,Crime,YouTube,English,1,0,0,YouTube Drama Lovers
+SNU1230,Romance,Anime,Netflix,Kannada,0,9,1,Netflix Drama Lovers
+SNU1231,Action,Fantasy,Netflix,Hindi,1,7,1,Netflix Drama Lovers
+SNU1232,Action,Sitcom,Netflix,Malayalam,0,7,1,Netflix Drama Lovers
+SNU1233,Drama,Crime,Netflix,Bengali,1,9,1,Netflix Drama Lovers
+SNU1234,Comedy,Sitcom,Netflix,Hindi,5,13,1,Netflix Drama Lovers
+SNU1235,Comedy,Drama,Netflix,Hindi,2,8,1,Netflix Drama Lovers
+SNU1236,Drama,Fantasy,ZEE5,English,3,1,0,YouTube Drama Lovers
+SNU1237,Horror,Teen,ZEE5,Hindi,3,7,0,YouTube Drama Lovers
+SNU1238,Sci-Fi,Drama,Netflix,English,1,10,1,Netflix Drama Lovers
+SNU1239,Drama,Drama,Netflix,Malayalam,1,8,1,Netflix Drama Lovers
+SNU1240,Biopic,Anime,YouTube,Marathi,1,8,1,Netflix Drama Lovers
+SNU1241,Thriller,Anime,JioCinema,Bengali,0,3,0,YouTube Drama Lovers
+SNU1242,Comedy,Sitcom,Prime Video,English,0,9,1,Netflix Drama Lovers
+SNU1243,Documentary,K-Drama,YouTube,Kannada,3,1,0,YouTube Drama Lovers
+SNU1244,Romance,Crime,Netflix,Malayalam,2,6,0,YouTube Drama Lovers
+SNU1245,Romance,Anime,Netflix,English,2,7,1,Netflix Drama Lovers
+SNU1246,Comedy,Drama,Disney+ Hotstar,English,2,0,0,YouTube Drama Lovers
+SNU1247,Comedy,Fantasy,Netflix,Other,1,3,0,YouTube Drama Lovers
+SNU1248,Animation,K-Drama,JioCinema,Hindi,1,0,0,YouTube Drama Lovers
+SNU1249,Documentary,K-Drama,YouTube,Hindi,1,9,1,Netflix Drama Lovers
+SNU1250,Action,Fantasy,Disney+ Hotstar,Hindi,2,3,0,YouTube Drama Lovers
+SNU1251,Drama,Sitcom,Netflix,Telugu,3,13,1,Netflix Drama Lovers
+SNU1252,Comedy,Sitcom,Netflix,English,0,14,1,Netflix Drama Lovers
+SNU1253,Horror,Teen,ZEE5,English,2,6,0,YouTube Drama Lovers
+SNU1254,Animation,Drama,Disney+ Hotstar,Tamil,1,5,0,YouTube Drama Lovers
+SNU1255,Romance,Crime,Netflix,Hindi,3,8,1,Netflix Drama Lovers
+SNU1256,Documentary,Teen,YouTube,Hindi,1,4,0,YouTube Drama Lovers
+SNU1257,Drama,Sitcom,Disney+ Hotstar,Marathi,1,5,0,YouTube Drama Lovers
+SNU1258,Drama,Drama,Netflix,English,2,11,1,Netflix Drama Lovers
+SNU1259,Horror,Anime,ZEE5,English,1,1,0,YouTube Drama Lovers
+SNU1260,Action,Historical,Prime Video,Marathi,0,0,0,YouTube Drama Lovers
+SNU1261,Action,Drama,Netflix,Bengali,3,11,1,Netflix Drama Lovers
+SNU1262,Drama,Drama,Prime Video,Other,1,9,1,Netflix Drama Lovers
+SNU1263,Comedy,Drama,Prime Video,English,0,2,0,YouTube Drama Lovers
+SNU1264,Drama,Drama,Netflix,Malayalam,2,9,1,Netflix Drama Lovers
+SNU1265,Romance,Sitcom,Netflix,English,1,10,1,Netflix Drama Lovers
+SNU1266,Sci-Fi,Fantasy,Netflix,Bengali,1,10,1,Netflix Drama Lovers
+SNU1267,Comedy,Fantasy,Netflix,Hindi,0,16,1,Netflix Drama Lovers
+SNU1268,Documentary,Teen,YouTube,English,2,5,0,YouTube Drama Lovers
+SNU1269,Biopic,Sitcom,YouTube,Hindi,2,2,0,YouTube Drama Lovers
+SNU1270,Comedy,Anime,Netflix,Hindi,1,12,1,Netflix Drama Lovers
+SNU1271,Biopic,Sitcom,Prime Video,English,1,10,1,Netflix Drama Lovers
+SNU1272,Comedy,K-Drama,YouTube,Telugu,2,5,0,YouTube Drama Lovers
+SNU1273,Animation,Crime,YouTube,Marathi,2,0,0,YouTube Drama Lovers
+SNU1274,Drama,Fantasy,Netflix,Bengali,0,16,1,Netflix Drama Lovers
+SNU1275,Action,Fantasy,Netflix,Hindi,4,3,0,YouTube Drama Lovers
+SNU1276,Action,Sitcom,Netflix,English,0,12,1,Netflix Drama Lovers
+SNU1277,Drama,Sitcom,JioCinema,English,1,14,1,Netflix Drama Lovers
+SNU1278,Biopic,K-Drama,YouTube,Tamil,1,3,0,YouTube Drama Lovers
+SNU1279,Drama,Sitcom,Prime Video,English,0,13,1,Netflix Drama Lovers
+SNU1280,Animation,Sitcom,JioCinema,English,1,1,0,YouTube Drama Lovers
+SNU1281,Documentary,Anime,JioCinema,Hindi,2,0,0,YouTube Drama Lovers
+SNU1282,Comedy,Crime,ZEE5,English,1,2,0,YouTube Drama Lovers
+SNU1283,Action,Drama,Netflix,Kannada,1,8,1,Netflix Drama Lovers
+SNU1284,Action,Historical,Disney+ Hotstar,English,0,8,1,Netflix Drama Lovers
+SNU1285,Action,Anime,SonyLIV,Kannada,0,0,0,YouTube Drama Lovers
+SNU1286,Comedy,Crime,YouTube,English,0,0,0,YouTube Drama Lovers
+SNU1287,Comedy,Drama,Netflix,English,2,2,0,YouTube Drama Lovers
+SNU1288,Action,Sitcom,Prime Video,English,6,16,1,Netflix Drama Lovers
+SNU1289,Crime,Crime,Prime Video,English,0,11,1,Netflix Drama Lovers
+SNU1290,Drama,Drama,Netflix,Hindi,2,10,1,Netflix Drama Lovers
+SNU1291,Drama,Sitcom,Disney+ Hotstar,Malayalam,1,0,0,YouTube Drama Lovers
+SNU1292,Thriller,Teen,ZEE5,Kannada,1,7,1,Netflix Drama Lovers
+SNU1293,Comedy,Historical,Disney+ Hotstar,English,2,1,0,YouTube Drama Lovers
+SNU1294,Action,Drama,Netflix,Other,0,5,1,Netflix Drama Lovers
+SNU1295,Documentary,Fantasy,SonyLIV,Malayalam,2,4,0,YouTube Drama Lovers
+SNU1296,Comedy,Historical,Disney+ Hotstar,Hindi,0,2,0,YouTube Drama Lovers
+SNU1297,Animation,Drama,Disney+ Hotstar,Tamil,2,0,0,YouTube Drama Lovers
+SNU1298,Comedy,Sitcom,Netflix,English,0,7,1,Netflix Drama Lovers
+SNU1299,Romance,Drama,Netflix,English,1,0,0,YouTube Drama Lovers
+SNU1300,Drama,Drama,Netflix,English,2,0,0,YouTube Drama Lovers
+SNU1301,Documentary,Teen,SonyLIV,English,3,4,0,YouTube Drama Lovers
+SNU1302,Romance,Drama,Netflix,Hindi,1,13,1,Netflix Drama Lovers
+SNU1303,Comedy,Teen,YouTube,Bengali,1,1,0,YouTube Drama Lovers
+SNU1304,Sci-Fi,Crime,ZEE5,Hindi,0,10,1,Netflix Drama Lovers
+SNU1305,Comedy,Sitcom,Netflix,English,0,11,1,Netflix Drama Lovers
+SNU1306,Biopic,Historical,Prime Video,English,3,12,1,Netflix Drama Lovers
+SNU1307,Romance,Anime,Netflix,Hindi,2,1,0,YouTube Drama Lovers
+SNU1308,Horror,Fantasy,SonyLIV,Hindi,0,3,0,YouTube Drama Lovers
+SNU1309,Comedy,Crime,Netflix,English,0,7,1,Netflix Drama Lovers
+SNU1310,Drama,Drama,Disney+ Hotstar,Bengali,3,0,0,YouTube Drama Lovers
+SNU1311,Animation,Anime,YouTube,Kannada,3,0,0,YouTube Drama Lovers
+SNU1312,Action,Drama,Disney+ Hotstar,Tamil,2,0,0,YouTube Drama Lovers
+SNU1313,Animation,Sitcom,YouTube,English,2,3,0,YouTube Drama Lovers
+SNU1314,Comedy,Sitcom,Netflix,Bengali,1,15,1,Netflix Drama Lovers
+SNU1315,Comedy,Drama,Netflix,Hindi,2,6,1,Netflix Drama Lovers
+SNU1316,Comedy,Drama,Netflix,English,2,7,1,Netflix Drama Lovers
+SNU1317,Comedy,Anime,YouTube,Other,2,4,0,YouTube Drama Lovers
+SNU1318,Drama,Crime,Prime Video,English,3,0,0,YouTube Drama Lovers
+SNU1319,Drama,Drama,Netflix,English,2,5,0,YouTube Drama Lovers
+SNU1320,Romance,Drama,Netflix,English,2,12,1,Netflix Drama Lovers
+SNU1321,Drama,Fantasy,Disney+ Hotstar,English,2,11,1,Netflix Drama Lovers
+SNU1322,Sci-Fi,Sitcom,ZEE5,Tamil,2,2,0,YouTube Drama Lovers
+SNU1323,Documentary,Crime,YouTube,Marathi,0,5,0,YouTube Drama Lovers
+SNU1324,Comedy,Crime,Prime Video,Malayalam,1,4,0,YouTube Drama Lovers
+SNU1325,Animation,K-Drama,YouTube,Hindi,3,1,0,YouTube Drama Lovers
+SNU1326,Biopic,K-Drama,YouTube,Other,0,8,1,Netflix Drama Lovers
+SNU1327,Documentary,Crime,YouTube,English,3,3,0,YouTube Drama Lovers
+SNU1328,Crime,Drama,Prime Video,Bengali,0,4,0,YouTube Drama Lovers
+SNU1329,Documentary,Sitcom,YouTube,Other,0,0,0,YouTube Drama Lovers
+SNU1330,Animation,Sitcom,ZEE5,Kannada,1,6,0,YouTube Drama Lovers
+SNU1331,Sci-Fi,Teen,JioCinema,Telugu,4,6,0,YouTube Drama Lovers
+SNU1332,Comedy,Drama,Netflix,English,1,4,0,YouTube Drama Lovers
+SNU1333,Drama,Sitcom,YouTube,Other,1,2,0,YouTube Drama Lovers
+SNU1334,Comedy,Fantasy,Netflix,Tamil,0,7,1,Netflix Drama Lovers
+SNU1335,Drama,Drama,Netflix,Kannada,3,5,0,YouTube Drama Lovers
+SNU1336,Action,Drama,Prime Video,Other,1,4,0,YouTube Drama Lovers
+SNU1337,Animation,Teen,YouTube,Hindi,1,5,0,YouTube Drama Lovers
+SNU1338,Drama,Drama,Disney+ Hotstar,Kannada,3,1,0,YouTube Drama Lovers
+SNU1339,Drama,Historical,Prime Video,Hindi,0,11,1,Netflix Drama Lovers
+SNU1340,Documentary,Anime,JioCinema,English,4,0,0,YouTube Drama Lovers
+SNU1341,Documentary,Crime,SonyLIV,English,5,2,0,YouTube Drama Lovers
+SNU1342,Comedy,Drama,Prime Video,English,0,10,1,Netflix Drama Lovers
+SNU1343,Comedy,Sitcom,YouTube,English,1,4,0,YouTube Drama Lovers
+SNU1344,Drama,Crime,Netflix,Marathi,1,7,1,Netflix Drama Lovers
+SNU1345,Comedy,Crime,Prime Video,English,2,4,0,YouTube Drama Lovers
+SNU1346,Documentary,K-Drama,YouTube,English,3,8,0,YouTube Drama Lovers
+SNU1347,Documentary,Teen,YouTube,Marathi,0,6,0,YouTube Drama Lovers
+SNU1348,Horror,Historical,JioCinema,English,2,8,1,Netflix Drama Lovers
+SNU1349,Animation,Sitcom,YouTube,Bengali,1,6,0,YouTube Drama Lovers
+SNU1350,Comedy,Crime,YouTube,English,2,7,0,YouTube Drama Lovers
+SNU1351,Documentary,Teen,YouTube,Telugu,1,0,0,YouTube Drama Lovers
+SNU1352,Drama,Fantasy,Netflix,Hindi,0,1,0,YouTube Drama Lovers
+SNU1353,Comedy,Sitcom,Netflix,English,1,2,0,YouTube Drama Lovers
+SNU1354,Action,Fantasy,Disney+ Hotstar,Bengali,3,5,0,YouTube Drama Lovers
+SNU1355,Drama,Drama,Netflix,Malayalam,3,12,1,Netflix Drama Lovers
+SNU1356,Romance,Crime,Netflix,Other,1,13,1,Netflix Drama Lovers
+SNU1357,Comedy,Historical,Disney+ Hotstar,Tamil,3,9,1,Netflix Drama Lovers
+SNU1358,Sci-Fi,Sitcom,Netflix,Marathi,0,12,1,Netflix Drama Lovers
+SNU1359,Horror,K-Drama,SonyLIV,Hindi,2,6,0,YouTube Drama Lovers
+SNU1360,Drama,Crime,Netflix,English,0,8,1,Netflix Drama Lovers
+SNU1361,Comedy,Crime,Netflix,English,1,10,1,Netflix Drama Lovers
+SNU1362,Crime,Crime,Prime Video,English,0,2,0,YouTube Drama Lovers
+SNU1363,Action,Anime,Netflix,Telugu,1,6,1,Netflix Drama Lovers
+SNU1364,Romance,Fantasy,ZEE5,Hindi,2,3,0,YouTube Drama Lovers
+SNU1365,Thriller,Anime,SonyLIV,English,0,0,0,YouTube Drama Lovers
+SNU1366,Action,Crime,Netflix,English,4,9,1,Netflix Drama Lovers
+SNU1367,Drama,Sitcom,Netflix,Telugu,6,10,1,Netflix Drama Lovers
+SNU1368,Biopic,Historical,Disney+ Hotstar,Kannada,0,9,1,Netflix Drama Lovers
+SNU1369,Drama,Sitcom,Netflix,Malayalam,0,8,1,Netflix Drama Lovers
+SNU1370,Horror,Anime,SonyLIV,Marathi,1,1,0,YouTube Drama Lovers
+SNU1371,Biopic,Sitcom,Prime Video,Other,1,13,1,Netflix Drama Lovers
+SNU1372,Documentary,K-Drama,YouTube,English,1,4,0,YouTube Drama Lovers
+SNU1373,Drama,Drama,Netflix,English,3,4,0,YouTube Drama Lovers
+SNU1374,Crime,Crime,Prime Video,Telugu,1,7,1,Netflix Drama Lovers
+SNU1375,Animation,K-Drama,YouTube,English,1,7,0,YouTube Drama Lovers
+SNU1376,Action,Drama,Netflix,English,0,8,1,Netflix Drama Lovers
+SNU1377,Biopic,Sitcom,Prime Video,English,3,10,1,Netflix Drama Lovers
+SNU1378,Animation,Teen,YouTube,English,0,5,0,YouTube Drama Lovers
+SNU1379,Comedy,Sitcom,Netflix,English,1,6,1,Netflix Drama Lovers
+SNU1380,Comedy,Drama,Netflix,English,2,12,1,Netflix Drama Lovers
+SNU1381,Animation,Teen,YouTube,English,2,7,0,YouTube Drama Lovers
+SNU1382,Comedy,Sitcom,Prime Video,Other,2,5,0,YouTube Drama Lovers
+SNU1383,Biopic,Historical,Prime Video,Telugu,2,8,1,Netflix Drama Lovers
+SNU1384,Romance,Drama,Netflix,Tamil,1,15,1,Netflix Drama Lovers
+SNU1385,Comedy,Sitcom,Prime Video,Bengali,3,20,1,Netflix Drama Lovers
+SNU1386,Documentary,Crime,JioCinema,English,0,2,0,YouTube Drama Lovers
+SNU1387,Drama,Historical,Disney+ Hotstar,Telugu,2,2,0,YouTube Drama Lovers
+SNU1388,Comedy,Sitcom,Netflix,English,1,6,1,Netflix Drama Lovers
+SNU1389,Comedy,Anime,YouTube,English,2,5,0,YouTube Drama Lovers
+SNU1390,Crime,Crime,Prime Video,English,1,8,1,Netflix Drama Lovers
+SNU1391,Comedy,Historical,Disney+ Hotstar,Kannada,1,4,0,YouTube Drama Lovers
+SNU1392,Sci-Fi,Fantasy,Netflix,Other,1,6,1,Netflix Drama Lovers
+SNU1393,Comedy,Drama,Netflix,English,3,6,0,YouTube Drama Lovers
+SNU1394,Comedy,Drama,Netflix,English,1,5,1,Netflix Drama Lovers
+SNU1395,Romance,K-Drama,ZEE5,Tamil,0,0,0,YouTube Drama Lovers
+SNU1396,Biopic,K-Drama,YouTube,Other,3,5,0,YouTube Drama Lovers
+SNU1397,Comedy,Anime,Netflix,Hindi,0,7,1,Netflix Drama Lovers
+SNU1398,Drama,Fantasy,Disney+ Hotstar,English,3,11,1,Netflix Drama Lovers
+SNU1399,Romance,Drama,Netflix,Marathi,0,9,1,Netflix Drama Lovers
+SNU1400,Crime,Crime,Prime Video,English,3,1,0,YouTube Drama Lovers
+SNU1401,Action,Fantasy,Disney+ Hotstar,English,0,12,1,Netflix Drama Lovers
+SNU1402,Drama,Sitcom,Netflix,Hindi,0,10,1,Netflix Drama Lovers
+SNU1403,Action,Drama,Prime Video,English,3,13,1,Netflix Drama Lovers
+SNU1404,Biopic,K-Drama,JioCinema,Other,0,3,0,YouTube Drama Lovers
+SNU1405,Romance,Anime,Netflix,English,1,7,1,Netflix Drama Lovers
+SNU1406,Biopic,Fantasy,JioCinema,Hindi,2,1,0,YouTube Drama Lovers
+SNU1407,Action,Crime,Netflix,English,1,9,1,Netflix Drama Lovers
+SNU1408,Drama,Drama,Netflix,Hindi,3,9,1,Netflix Drama Lovers
+SNU1409,Animation,K-Drama,SonyLIV,English,1,5,0,YouTube Drama Lovers
+SNU1410,Animation,Fantasy,ZEE5,Telugu,1,1,0,YouTube Drama Lovers
+SNU1411,Drama,Crime,YouTube,English,3,8,1,Netflix Drama Lovers
+SNU1412,Animation,K-Drama,YouTube,English,2,5,0,YouTube Drama Lovers
+SNU1413,Romance,Sitcom,Netflix,Hindi,0,13,1,Netflix Drama Lovers
+SNU1414,Drama,Crime,Netflix,English,2,13,1,Netflix Drama Lovers
+SNU1415,Drama,Anime,SonyLIV,Tamil,3,4,0,YouTube Drama Lovers
+SNU1416,Animation,Sitcom,SonyLIV,Hindi,1,5,0,YouTube Drama Lovers
+SNU1417,Sci-Fi,Anime,Netflix,English,1,10,1,Netflix Drama Lovers
+SNU1418,Action,Crime,SonyLIV,English,1,0,0,YouTube Drama Lovers
+SNU1419,Comedy,Anime,YouTube,Malayalam,2,4,0,YouTube Drama Lovers
+SNU1420,Romance,Drama,Netflix,Bengali,1,11,1,Netflix Drama Lovers
+SNU1421,Action,Historical,Prime Video,English,0,11,1,Netflix Drama Lovers
+SNU1422,Documentary,Teen,YouTube,English,0,13,1,Netflix Drama Lovers
+SNU1423,Drama,Sitcom,Netflix,English,0,9,1,Netflix Drama Lovers
+SNU1424,Animation,Fantasy,ZEE5,Hindi,1,11,1,Netflix Drama Lovers
+SNU1425,Action,Teen,JioCinema,Hindi,3,5,0,YouTube Drama Lovers
+SNU1426,Romance,Drama,Netflix,English,0,4,0,YouTube Drama Lovers
+SNU1427,Comedy,Historical,Prime Video,Hindi,1,10,1,Netflix Drama Lovers
+SNU1428,Documentary,K-Drama,YouTube,Hindi,2,8,0,YouTube Drama Lovers
+SNU1429,Biopic,K-Drama,YouTube,English,2,4,0,YouTube Drama Lovers
+SNU1430,Biopic,K-Drama,YouTube,English,3,7,0,YouTube Drama Lovers
+SNU1431,Romance,Crime,ZEE5,Other,3,0,0,YouTube Drama Lovers
+SNU1432,Biopic,Teen,SonyLIV,English,0,6,0,YouTube Drama Lovers
+SNU1433,Romance,Fantasy,JioCinema,English,0,9,1,Netflix Drama Lovers
+SNU1434,Sci-Fi,Sitcom,Netflix,Kannada,2,8,1,Netflix Drama Lovers
+SNU1435,Crime,Crime,Prime Video,English,2,5,0,YouTube Drama Lovers
+SNU1436,Romance,Sitcom,Netflix,Bengali,1,6,1,Netflix Drama Lovers
+SNU1437,Action,Drama,Disney+ Hotstar,Malayalam,2,1,0,YouTube Drama Lovers
+SNU1438,Biopic,Crime,Prime Video,Hindi,0,12,1,Netflix Drama Lovers
+SNU1439,Comedy,Anime,YouTube,Hindi,1,5,0,YouTube Drama Lovers
+SNU1440,Drama,Sitcom,Prime Video,English,2,4,0,YouTube Drama Lovers
+SNU1441,Biopic,Crime,Prime Video,English,2,10,1,Netflix Drama Lovers
+SNU1442,Biopic,K-Drama,YouTube,Other,3,3,0,YouTube Drama Lovers
+SNU1443,Comedy,Fantasy,Netflix,Kannada,3,2,0,YouTube Drama Lovers
+SNU1444,Comedy,Crime,Netflix,English,1,10,1,Netflix Drama Lovers
+SNU1445,Horror,Fantasy,JioCinema,Other,2,6,0,YouTube Drama Lovers
+SNU1446,Drama,Sitcom,YouTube,English,1,3,0,YouTube Drama Lovers
+SNU1447,Comedy,Teen,YouTube,Bengali,1,3,0,YouTube Drama Lovers
+SNU1448,Comedy,Anime,YouTube,English,3,4,0,YouTube Drama Lovers
+SNU1449,Animation,Drama,Disney+ Hotstar,English,2,8,1,Netflix Drama Lovers
+SNU1450,Animation,Sitcom,Disney+ Hotstar,English,1,8,1,Netflix Drama Lovers
+SNU1451,Documentary,K-Drama,JioCinema,English,2,6,0,YouTube Drama Lovers
+SNU1452,Comedy,Historical,Prime Video,Hindi,3,9,1,Netflix Drama Lovers
+SNU1453,Drama,Drama,Disney+ Hotstar,Hindi,2,0,0,YouTube Drama Lovers
+SNU1454,Action,Crime,Netflix,Bengali,4,3,0,YouTube Drama Lovers
+SNU1455,Drama,Sitcom,Disney+ Hotstar,Hindi,1,2,0,YouTube Drama Lovers
+SNU1456,Drama,Sitcom,Netflix,English,4,10,1,Netflix Drama Lovers
+SNU1457,Action,Anime,Netflix,English,4,4,0,YouTube Drama Lovers
+SNU1458,Comedy,Drama,Netflix,Other,3,5,0,YouTube Drama Lovers
+SNU1459,Drama,Sitcom,Netflix,English,0,7,1,Netflix Drama Lovers
+SNU1460,Drama,Anime,Netflix,Telugu,2,5,0,YouTube Drama Lovers
+SNU1461,Drama,Drama,Netflix,English,2,12,1,Netflix Drama Lovers
+SNU1462,Action,Drama,Netflix,English,1,7,1,Netflix Drama Lovers
+SNU1463,Romance,Fantasy,Netflix,English,2,4,0,YouTube Drama Lovers
+SNU1464,Drama,Fantasy,Disney+ Hotstar,English,1,0,0,YouTube Drama Lovers
+SNU1465,Drama,Fantasy,JioCinema,Other,1,0,0,YouTube Drama Lovers
+SNU1466,Drama,Crime,Netflix,Telugu,1,0,0,YouTube Drama Lovers
+SNU1467,Action,Drama,Disney+ Hotstar,Bengali,0,11,1,Netflix Drama Lovers
+SNU1468,Documentary,Anime,YouTube,English,4,4,0,YouTube Drama Lovers
+SNU1469,Animation,Crime,YouTube,Marathi,1,10,1,Netflix Drama Lovers
+SNU1470,Action,Drama,Netflix,Malayalam,1,8,1,Netflix Drama Lovers
+SNU1471,Action,Fantasy,Disney+ Hotstar,Telugu,2,7,0,YouTube Drama Lovers
+SNU1472,Romance,Crime,Netflix,English,1,8,1,Netflix Drama Lovers
+SNU1473,Crime,Drama,Prime Video,Hindi,1,1,0,YouTube Drama Lovers
+SNU1474,Action,Historical,Prime Video,Hindi,0,4,0,YouTube Drama Lovers
+SNU1475,Thriller,K-Drama,SonyLIV,Hindi,3,0,0,YouTube Drama Lovers
+SNU1476,Comedy,K-Drama,YouTube,Telugu,3,3,0,YouTube Drama Lovers
+SNU1477,Comedy,Historical,Disney+ Hotstar,Hindi,1,11,1,Netflix Drama Lovers
+SNU1478,Biopic,Historical,Prime Video,Hindi,2,4,0,YouTube Drama Lovers
+SNU1479,Comedy,Fantasy,Netflix,Marathi,0,10,1,Netflix Drama Lovers
+SNU1480,Action,Fantasy,SonyLIV,Kannada,2,1,0,YouTube Drama Lovers
+SNU1481,Action,Sitcom,Disney+ Hotstar,English,0,7,1,Netflix Drama Lovers
+SNU1482,Action,Sitcom,Netflix,Telugu,1,10,1,Netflix Drama Lovers
+SNU1483,Romance,Crime,Netflix,English,4,8,1,Netflix Drama Lovers
+SNU1484,Sci-Fi,Drama,Netflix,Tamil,3,5,0,YouTube Drama Lovers
+SNU1485,Drama,Crime,Prime Video,Kannada,1,7,1,Netflix Drama Lovers
+SNU1486,Comedy,Historical,Prime Video,English,0,3,0,YouTube Drama Lovers
+SNU1487,Documentary,Anime,ZEE5,Hindi,1,5,0,YouTube Drama Lovers
+SNU1488,Comedy,Drama,Disney+ Hotstar,Hindi,3,0,0,YouTube Drama Lovers
+SNU1489,Comedy,Sitcom,Prime Video,Marathi,1,14,1,Netflix Drama Lovers
+SNU1490,Drama,Drama,Netflix,English,2,8,1,Netflix Drama Lovers
+SNU1491,Comedy,Drama,Netflix,Hindi,1,14,1,Netflix Drama Lovers
+SNU1492,Comedy,Anime,Netflix,English,4,10,1,Netflix Drama Lovers
+SNU1493,Drama,Historical,Prime Video,Kannada,1,9,1,Netflix Drama Lovers
+SNU1494,Action,Historical,Disney+ Hotstar,Other,0,4,0,YouTube Drama Lovers
+SNU1495,Comedy,K-Drama,JioCinema,Malayalam,0,1,0,YouTube Drama Lovers
+SNU1496,Biopic,Anime,YouTube,Hindi,1,1,0,YouTube Drama Lovers
+SNU1497,Drama,Drama,Netflix,Hindi,0,11,1,Netflix Drama Lovers
+SNU1498,Action,Crime,ZEE5,English,3,4,0,YouTube Drama Lovers
+SNU1499,Drama,Crime,Netflix,English,3,8,1,Netflix Drama Lovers
+SNU1500,Drama,Crime,Netflix,Telugu,1,5,0,YouTube Drama Lovers
+SNU1501,Crime,Sitcom,Prime Video,English,1,8,1,Netflix Drama Lovers
+SNU1502,Drama,Sitcom,Disney+ Hotstar,Kannada,1,10,1,Netflix Drama Lovers
+SNU1503,Romance,Crime,Netflix,English,2,8,1,Netflix Drama Lovers
+SNU1504,Comedy,Fantasy,Netflix,Other,2,0,0,YouTube Drama Lovers
+SNU1505,Drama,Crime,Netflix,English,1,9,1,Netflix Drama Lovers
+SNU1506,Comedy,Crime,Netflix,English,2,11,1,Netflix Drama Lovers
+SNU1507,Comedy,Sitcom,Netflix,English,1,6,1,Netflix Drama Lovers
+SNU1508,Drama,Fantasy,Netflix,English,3,9,1,Netflix Drama Lovers
+SNU1509,Drama,Historical,Prime Video,Hindi,2,6,0,YouTube Drama Lovers
+SNU1510,Comedy,Anime,YouTube,Tamil,2,5,0,YouTube Drama Lovers
+SNU1511,Animation,Sitcom,YouTube,English,2,2,0,YouTube Drama Lovers
+SNU1512,Thriller,K-Drama,ZEE5,Bengali,0,0,0,YouTube Drama Lovers
+SNU1513,Comedy,Sitcom,Netflix,English,0,10,1,Netflix Drama Lovers
+SNU1514,Biopic,Sitcom,Prime Video,English,1,3,0,YouTube Drama Lovers
+SNU1515,Drama,Fantasy,Netflix,Other,0,9,1,Netflix Drama Lovers
+SNU1516,Action,Anime,Netflix,English,0,8,1,Netflix Drama Lovers
+SNU1517,Action,Drama,Prime Video,English,2,5,0,YouTube Drama Lovers
+SNU1518,Action,Sitcom,Disney+ Hotstar,Hindi,1,5,0,YouTube Drama Lovers
+SNU1519,Crime,Historical,Prime Video,English,2,6,0,YouTube Drama Lovers
+SNU1520,Action,Anime,Netflix,English,1,10,1,Netflix Drama Lovers
+SNU1521,Comedy,Sitcom,Netflix,English,1,4,0,YouTube Drama Lovers
+SNU1522,Romance,Fantasy,Netflix,Telugu,0,6,1,Netflix Drama Lovers
+SNU1523,Drama,Drama,Prime Video,English,0,5,1,Netflix Drama Lovers
+SNU1524,Crime,Historical,Prime Video,Hindi,2,3,0,YouTube Drama Lovers
+SNU1525,Action,Drama,Prime Video,Kannada,2,4,0,YouTube Drama Lovers
+SNU1526,Romance,Sitcom,Netflix,Bengali,1,10,1,Netflix Drama Lovers
+SNU1527,Biopic,Historical,Disney+ Hotstar,Hindi,2,8,1,Netflix Drama Lovers
+SNU1528,Romance,Fantasy,Netflix,English,5,4,0,YouTube Drama Lovers
+SNU1529,Documentary,Crime,YouTube,English,0,1,0,YouTube Drama Lovers
+SNU1530,Comedy,Historical,ZEE5,English,3,6,0,YouTube Drama Lovers
+SNU1531,Romance,Crime,Netflix,English,1,7,1,Netflix Drama Lovers
+SNU1532,Romance,Drama,Netflix,Other,0,1,0,YouTube Drama Lovers
+SNU1533,Drama,Crime,Netflix,Kannada,3,14,1,Netflix Drama Lovers
+SNU1534,Horror,Fantasy,JioCinema,Hindi,3,6,0,YouTube Drama Lovers
+SNU1535,Documentary,Anime,YouTube,Malayalam,0,0,0,YouTube Drama Lovers
+SNU1536,Drama,Anime,YouTube,Telugu,2,5,0,YouTube Drama Lovers
+SNU1537,Drama,Drama,Disney+ Hotstar,English,2,8,1,Netflix Drama Lovers
+SNU1538,Action,Drama,Prime Video,Marathi,1,8,1,Netflix Drama Lovers
+SNU1539,Horror,Anime,SonyLIV,Hindi,2,3,0,YouTube Drama Lovers
+SNU1540,Drama,Fantasy,Netflix,English,1,13,1,Netflix Drama Lovers
+SNU1541,Crime,Sitcom,Prime Video,English,1,8,1,Netflix Drama Lovers
+SNU1542,Drama,Fantasy,Netflix,Other,1,0,0,YouTube Drama Lovers
+SNU1543,Drama,Crime,Prime Video,Malayalam,2,6,0,YouTube Drama Lovers
+SNU1544,Sci-Fi,Fantasy,JioCinema,English,1,2,0,YouTube Drama Lovers
+SNU1545,Documentary,K-Drama,ZEE5,English,2,9,1,Netflix Drama Lovers
+SNU1546,Romance,Sitcom,Netflix,English,1,10,1,Netflix Drama Lovers
+SNU1547,Drama,K-Drama,YouTube,English,0,8,1,Netflix Drama Lovers
+SNU1548,Sci-Fi,Sitcom,Netflix,English,2,3,0,YouTube Drama Lovers
+SNU1549,Documentary,Crime,YouTube,Other,2,4,0,YouTube Drama Lovers
+SNU1550,Sci-Fi,K-Drama,SonyLIV,Tamil,4,6,0,YouTube Drama Lovers
+SNU1551,Drama,Fantasy,Disney+ Hotstar,Hindi,2,4,0,YouTube Drama Lovers
+SNU1552,Action,Sitcom,Netflix,English,0,7,1,Netflix Drama Lovers
+SNU1553,Drama,Anime,Netflix,Malayalam,2,5,0,YouTube Drama Lovers
+SNU1554,Comedy,Fantasy,Disney+ Hotstar,English,1,1,0,YouTube Drama Lovers
+SNU1555,Drama,Drama,Netflix,Hindi,0,9,1,Netflix Drama Lovers
+SNU1556,Documentary,Sitcom,YouTube,Bengali,0,10,1,Netflix Drama Lovers
+SNU1557,Drama,Sitcom,Netflix,English,0,11,1,Netflix Drama Lovers
+SNU1558,Drama,Sitcom,Netflix,Bengali,1,12,1,Netflix Drama Lovers
+SNU1559,Crime,Crime,Prime Video,English,2,8,1,Netflix Drama Lovers
+SNU1560,Action,Anime,Netflix,English,1,3,0,YouTube Drama Lovers
+SNU1561,Biopic,Teen,ZEE5,English,3,8,0,YouTube Drama Lovers
+SNU1562,Documentary,Sitcom,ZEE5,Hindi,2,1,0,YouTube Drama Lovers
+SNU1563,Comedy,Crime,Netflix,English,0,11,1,Netflix Drama Lovers
+SNU1564,Animation,Fantasy,Disney+ Hotstar,English,1,5,0,YouTube Drama Lovers
+SNU1565,Action,Drama,Disney+ Hotstar,Hindi,4,5,0,YouTube Drama Lovers
+SNU1566,Thriller,Historical,ZEE5,English,0,2,0,YouTube Drama Lovers
+SNU1567,Biopic,Anime,YouTube,English,2,3,0,YouTube Drama Lovers
+SNU1568,Drama,Historical,Disney+ Hotstar,Tamil,1,8,1,Netflix Drama Lovers
+SNU1569,Comedy,Anime,ZEE5,English,1,2,0,YouTube Drama Lovers
+SNU1570,Romance,Sitcom,Netflix,Other,0,5,1,Netflix Drama Lovers
+SNU1571,Thriller,K-Drama,SonyLIV,Kannada,2,2,0,YouTube Drama Lovers
+SNU1572,Romance,Sitcom,Netflix,Hindi,5,8,0,YouTube Drama Lovers
+SNU1573,Documentary,Sitcom,JioCinema,Marathi,0,2,0,YouTube Drama Lovers
+SNU1574,Romance,Drama,Netflix,English,2,11,1,Netflix Drama Lovers
+SNU1575,Sci-Fi,Drama,Netflix,Other,2,15,1,Netflix Drama Lovers
+SNU1576,Action,Historical,Prime Video,Hindi,0,4,0,YouTube Drama Lovers
+SNU1577,Action,Sitcom,Netflix,Hindi,2,8,1,Netflix Drama Lovers
+SNU1578,Animation,Drama,Disney+ Hotstar,Hindi,3,6,0,YouTube Drama Lovers
+SNU1579,Romance,Sitcom,Netflix,Hindi,0,5,1,Netflix Drama Lovers
+SNU1580,Sci-Fi,Fantasy,Netflix,Bengali,2,5,0,YouTube Drama Lovers
+SNU1581,Comedy,Sitcom,Disney+ Hotstar,English,2,4,0,YouTube Drama Lovers
+SNU1582,Comedy,Sitcom,Netflix,English,4,10,1,Netflix Drama Lovers
+SNU1583,Comedy,Drama,Netflix,English,1,3,0,YouTube Drama Lovers
+SNU1584,Action,Drama,Prime Video,English,2,3,0,YouTube Drama Lovers
+SNU1585,Drama,Sitcom,Prime Video,English,1,8,1,Netflix Drama Lovers
+SNU1586,Comedy,Anime,Netflix,English,0,5,1,Netflix Drama Lovers
+SNU1587,Romance,Drama,Netflix,English,2,6,1,Netflix Drama Lovers
+SNU1588,Romance,Drama,Netflix,Hindi,0,1,0,YouTube Drama Lovers
+SNU1589,Biopic,Drama,Disney+ Hotstar,English,1,7,1,Netflix Drama Lovers
+SNU1590,Drama,Fantasy,Netflix,English,2,10,1,Netflix Drama Lovers
+SNU1591,Comedy,K-Drama,YouTube,English,1,0,0,YouTube Drama Lovers
+SNU1592,Comedy,Crime,Prime Video,English,1,15,1,Netflix Drama Lovers
+SNU1593,Biopic,Sitcom,Disney+ Hotstar,Kannada,0,5,0,YouTube Drama Lovers
+SNU1594,Documentary,Fantasy,JioCinema,English,1,0,0,YouTube Drama Lovers
+SNU1595,Action,Sitcom,Netflix,Bengali,1,5,0,YouTube Drama Lovers
+SNU1596,Animation,Teen,YouTube,English,3,6,0,YouTube Drama Lovers
+SNU1597,Animation,Fantasy,Disney+ Hotstar,English,3,6,0,YouTube Drama Lovers
+SNU1598,Drama,Crime,Prime Video,Hindi,1,1,0,YouTube Drama Lovers
+SNU1599,Action,Anime,Netflix,English,3,5,0,YouTube Drama Lovers
+SNU1600,Thriller,K-Drama,ZEE5,English,0,0,0,YouTube Drama Lovers
+SNU1601,Comedy,Fantasy,Netflix,Malayalam,2,7,1,Netflix Drama Lovers
+SNU1602,Documentary,Anime,YouTube,Marathi,2,4,0,YouTube Drama Lovers
+SNU1603,Comedy,Fantasy,Netflix,Malayalam,0,16,1,Netflix Drama Lovers
+SNU1604,Sci-Fi,K-Drama,ZEE5,Bengali,3,8,0,YouTube Drama Lovers
+SNU1605,Drama,Sitcom,Disney+ Hotstar,English,0,7,1,Netflix Drama Lovers
+SNU1606,Horror,Anime,JioCinema,English,0,4,0,YouTube Drama Lovers
+SNU1607,Romance,Sitcom,Netflix,Hindi,4,12,1,Netflix Drama Lovers
+SNU1608,Comedy,Anime,YouTube,English,2,7,0,YouTube Drama Lovers
+SNU1609,Sci-Fi,Crime,Netflix,Hindi,1,7,1,Netflix Drama Lovers
+SNU1610,Documentary,Sitcom,SonyLIV,Telugu,1,4,0,YouTube Drama Lovers
+SNU1611,Documentary,Teen,ZEE5,Hindi,2,2,0,YouTube Drama Lovers
+SNU1612,Action,Sitcom,Prime Video,English,0,11,1,Netflix Drama Lovers
+SNU1613,Drama,Drama,Prime Video,English,2,14,1,Netflix Drama Lovers
+SNU1614,Drama,Drama,Prime Video,Hindi,1,7,1,Netflix Drama Lovers
+SNU1615,Comedy,Crime,SonyLIV,Hindi,2,4,0,YouTube Drama Lovers
+SNU1616,Action,Historical,Disney+ Hotstar,Kannada,4,0,0,YouTube Drama Lovers
+SNU1617,Drama,Crime,Netflix,Tamil,1,12,1,Netflix Drama Lovers
+SNU1618,Drama,Anime,SonyLIV,Telugu,1,3,0,YouTube Drama Lovers
+SNU1619,Thriller,Teen,JioCinema,Hindi,2,0,0,YouTube Drama Lovers
+SNU1620,Animation,Crime,YouTube,Hindi,2,4,0,YouTube Drama Lovers
+SNU1621,Documentary,Anime,YouTube,English,0,4,0,YouTube Drama Lovers
+SNU1622,Action,Sitcom,Prime Video,English,1,3,0,YouTube Drama Lovers
+SNU1623,Drama,Drama,Netflix,Hindi,1,4,0,YouTube Drama Lovers
+SNU1624,Comedy,Sitcom,Prime Video,Hindi,1,3,0,YouTube Drama Lovers
+SNU1625,Drama,Fantasy,Netflix,English,1,3,0,YouTube Drama Lovers
+SNU1626,Sci-Fi,Drama,Netflix,Kannada,1,7,1,Netflix Drama Lovers
+SNU1627,Documentary,K-Drama,YouTube,Telugu,4,4,0,YouTube Drama Lovers
+SNU1628,Drama,Sitcom,Netflix,English,1,4,0,YouTube Drama Lovers
+SNU1629,Comedy,Fantasy,Netflix,Tamil,1,10,1,Netflix Drama Lovers
+SNU1630,Action,Crime,Prime Video,English,0,7,1,Netflix Drama Lovers
+SNU1631,Drama,Sitcom,Netflix,Marathi,0,9,1,Netflix Drama Lovers
+SNU1632,Documentary,Crime,YouTube,English,2,2,0,YouTube Drama Lovers
+SNU1633,Thriller,Anime,SonyLIV,Malayalam,2,2,0,YouTube Drama Lovers
+SNU1634,Comedy,Crime,Netflix,English,0,12,1,Netflix Drama Lovers
+SNU1635,Action,Historical,Prime Video,English,1,9,1,Netflix Drama Lovers
+SNU1636,Comedy,Fantasy,Disney+ Hotstar,Kannada,0,9,1,Netflix Drama Lovers
+SNU1637,Drama,Fantasy,Netflix,English,1,7,1,Netflix Drama Lovers
+SNU1638,Drama,Historical,Disney+ Hotstar,Hindi,1,1,0,YouTube Drama Lovers
+SNU1639,Drama,Crime,SonyLIV,English,2,2,0,YouTube Drama Lovers
+SNU1640,Action,Drama,Disney+ Hotstar,English,1,0,0,YouTube Drama Lovers
+SNU1641,Drama,Sitcom,Disney+ Hotstar,English,0,8,1,Netflix Drama Lovers
+SNU1642,Crime,Drama,Prime Video,English,1,9,1,Netflix Drama Lovers
+SNU1643,Comedy,Crime,Netflix,English,2,6,1,Netflix Drama Lovers
+SNU1644,Comedy,Crime,SonyLIV,English,1,7,1,Netflix Drama Lovers
+SNU1645,Drama,Anime,YouTube,Hindi,1,6,0,YouTube Drama Lovers
+SNU1646,Romance,Sitcom,Netflix,English,0,13,1,Netflix Drama Lovers
+SNU1647,Crime,Crime,Prime Video,Bengali,0,0,0,YouTube Drama Lovers
+SNU1648,Romance,Sitcom,Netflix,English,1,0,0,YouTube Drama Lovers
+SNU1649,Biopic,Historical,Disney+ Hotstar,Other,3,6,0,YouTube Drama Lovers
+SNU1650,Drama,Historical,Prime Video,English,1,3,0,YouTube Drama Lovers
+SNU1651,Romance,Fantasy,JioCinema,Marathi,3,2,0,YouTube Drama Lovers
+SNU1652,Sci-Fi,Sitcom,Netflix,Hindi,0,1,0,YouTube Drama Lovers
+SNU1653,Romance,Crime,Netflix,English,1,12,1,Netflix Drama Lovers
+SNU1654,Crime,Historical,Prime Video,Kannada,2,6,0,YouTube Drama Lovers
+SNU1655,Biopic,Sitcom,Prime Video,Tamil,2,5,0,YouTube Drama Lovers
+SNU1656,Romance,Drama,Netflix,English,2,10,1,Netflix Drama Lovers
+SNU1657,Action,Historical,Prime Video,Tamil,3,10,1,Netflix Drama Lovers
+SNU1658,Romance,Drama,Netflix,English,1,5,1,Netflix Drama Lovers
+SNU1659,Drama,Crime,Netflix,Kannada,1,2,0,YouTube Drama Lovers
+SNU1660,Crime,Sitcom,Prime Video,Tamil,1,1,0,YouTube Drama Lovers
+SNU1661,Horror,K-Drama,JioCinema,Malayalam,2,0,0,YouTube Drama Lovers
+SNU1662,Romance,Drama,Netflix,English,2,6,1,Netflix Drama Lovers
+SNU1663,Biopic,Drama,Prime Video,Hindi,1,0,0,YouTube Drama Lovers
+SNU1664,Action,Sitcom,Netflix,Other,2,0,0,YouTube Drama Lovers
+SNU1665,Thriller,Crime,JioCinema,Kannada,1,0,0,YouTube Drama Lovers
+SNU1666,Comedy,Crime,Netflix,Hindi,1,6,1,Netflix Drama Lovers
+SNU1667,Action,Anime,Netflix,Other,3,4,0,YouTube Drama Lovers
+SNU1668,Action,Fantasy,Disney+ Hotstar,Telugu,1,7,1,Netflix Drama Lovers
+SNU1669,Action,Historical,Disney+ Hotstar,English,3,3,0,YouTube Drama Lovers
+SNU1670,Sci-Fi,Sitcom,Netflix,Hindi,0,9,1,Netflix Drama Lovers
+SNU1671,Drama,Fantasy,Disney+ Hotstar,Telugu,3,4,0,YouTube Drama Lovers
+SNU1672,Drama,Historical,Disney+ Hotstar,English,3,6,0,YouTube Drama Lovers
+SNU1673,Action,Drama,Prime Video,English,1,5,0,YouTube Drama Lovers
+SNU1674,Sci-Fi,Drama,Netflix,English,0,6,1,Netflix Drama Lovers
+SNU1675,Drama,Historical,Disney+ Hotstar,English,2,9,1,Netflix Drama Lovers
+SNU1676,Comedy,Crime,Prime Video,Kannada,0,8,1,Netflix Drama Lovers
+SNU1677,Comedy,Historical,Prime Video,English,3,9,1,Netflix Drama Lovers
+SNU1678,Comedy,Sitcom,YouTube,English,1,8,1,Netflix Drama Lovers
+SNU1679,Comedy,Historical,Prime Video,Marathi,0,6,1,Netflix Drama Lovers
+SNU1680,Action,Sitcom,Netflix,Hindi,2,7,1,Netflix Drama Lovers
+SNU1681,Action,Crime,Prime Video,English,0,6,1,Netflix Drama Lovers
+SNU1682,Biopic,Historical,Disney+ Hotstar,Hindi,2,4,0,YouTube Drama Lovers
+SNU1683,Romance,Crime,Netflix,English,2,0,0,YouTube Drama Lovers
+SNU1684,Comedy,Drama,Prime Video,Hindi,3,9,1,Netflix Drama Lovers
+SNU1685,Drama,Sitcom,Disney+ Hotstar,Hindi,0,3,0,YouTube Drama Lovers
+SNU1686,Drama,Sitcom,Prime Video,English,2,8,1,Netflix Drama Lovers
+SNU1687,Comedy,Fantasy,Netflix,English,0,9,1,Netflix Drama Lovers
+SNU1688,Drama,Fantasy,Netflix,Hindi,1,9,1,Netflix Drama Lovers
+SNU1689,Sci-Fi,Sitcom,Netflix,English,4,7,0,YouTube Drama Lovers
+SNU1690,Romance,Drama,Netflix,English,0,7,1,Netflix Drama Lovers
+SNU1691,Action,Historical,Disney+ Hotstar,Telugu,0,0,0,YouTube Drama Lovers
+SNU1692,Biopic,Teen,YouTube,Hindi,1,8,1,Netflix Drama Lovers
+SNU1693,Animation,K-Drama,SonyLIV,Hindi,1,0,0,YouTube Drama Lovers
+SNU1694,Animation,Teen,ZEE5,Hindi,1,4,0,YouTube Drama Lovers
+SNU1695,Drama,Sitcom,Netflix,Hindi,1,5,0,YouTube Drama Lovers
+SNU1696,Comedy,Anime,Netflix,Marathi,1,8,1,Netflix Drama Lovers
+SNU1697,Drama,Sitcom,Netflix,Bengali,2,10,1,Netflix Drama Lovers
+SNU1698,Crime,Crime,Prime Video,English,4,15,1,Netflix Drama Lovers
+SNU1699,Comedy,Drama,Prime Video,English,1,9,1,Netflix Drama Lovers
+SNU1700,Drama,Crime,Prime Video,Telugu,2,12,1,Netflix Drama Lovers
+SNU1701,Drama,Sitcom,Netflix,English,0,5,1,Netflix Drama Lovers
+SNU1702,Action,Fantasy,Disney+ Hotstar,Other,2,8,1,Netflix Drama Lovers
+SNU1703,Comedy,Fantasy,Disney+ Hotstar,English,1,4,0,YouTube Drama Lovers
+SNU1704,Documentary,Crime,YouTube,Other,1,0,0,YouTube Drama Lovers
+SNU1705,Crime,Historical,Prime Video,Tamil,0,5,0,YouTube Drama Lovers
+SNU1706,Comedy,Sitcom,Netflix,English,1,5,1,Netflix Drama Lovers
+SNU1707,Drama,Sitcom,ZEE5,English,2,0,0,YouTube Drama Lovers
+SNU1708,Comedy,Drama,Disney+ Hotstar,English,1,10,1,Netflix Drama Lovers
+SNU1709,Action,Drama,Netflix,Kannada,1,10,1,Netflix Drama Lovers
+SNU1710,Sci-Fi,Drama,Netflix,English,1,3,0,YouTube Drama Lovers
+SNU1711,Drama,Drama,Netflix,English,1,8,1,Netflix Drama Lovers
+SNU1712,Drama,Sitcom,Prime Video,Other,1,7,1,Netflix Drama Lovers
+SNU1713,Comedy,Fantasy,Netflix,Malayalam,2,6,0,YouTube Drama Lovers
+SNU1714,Drama,Crime,Netflix,English,1,12,1,Netflix Drama Lovers
+SNU1715,Action,Drama,Netflix,English,3,11,1,Netflix Drama Lovers
+SNU1716,Comedy,Sitcom,Disney+ Hotstar,English,2,0,0,YouTube Drama Lovers
+SNU1717,Biopic,Fantasy,Disney+ Hotstar,Hindi,1,2,0,YouTube Drama Lovers
+SNU1718,Comedy,Sitcom,Netflix,English,1,7,1,Netflix Drama Lovers
+SNU1719,Sci-Fi,Fantasy,Netflix,Tamil,0,1,0,YouTube Drama Lovers
+SNU1720,Biopic,Anime,YouTube,English,3,10,1,Netflix Drama Lovers
+SNU1721,Romance,Drama,Netflix,English,1,0,0,YouTube Drama Lovers
+SNU1722,Romance,Fantasy,Netflix,English,0,0,0,YouTube Drama Lovers
+SNU1723,Romance,Fantasy,Netflix,Kannada,1,16,1,Netflix Drama Lovers
+SNU1724,Drama,Drama,Netflix,English,1,8,1,Netflix Drama Lovers
+SNU1725,Comedy,Sitcom,YouTube,Tamil,1,6,0,YouTube Drama Lovers
+SNU1726,Sci-Fi,Drama,Netflix,English,1,12,1,Netflix Drama Lovers
+SNU1727,Drama,Crime,YouTube,English,3,7,0,YouTube Drama Lovers
+SNU1728,Animation,Sitcom,Disney+ Hotstar,English,0,8,1,Netflix Drama Lovers
+SNU1729,Biopic,Teen,JioCinema,Malayalam,3,2,0,YouTube Drama Lovers
+SNU1730,Comedy,Crime,Prime Video,Marathi,5,7,0,YouTube Drama Lovers
+SNU1731,Drama,Historical,Disney+ Hotstar,English,5,2,0,YouTube Drama Lovers
+SNU1732,Crime,Historical,Prime Video,Marathi,1,3,0,YouTube Drama Lovers
+SNU1733,Romance,Drama,Netflix,Tamil,2,12,1,Netflix Drama Lovers
+SNU1734,Crime,Drama,Prime Video,Telugu,2,10,1,Netflix Drama Lovers
+SNU1735,Action,Crime,Prime Video,English,0,7,1,Netflix Drama Lovers
+SNU1736,Documentary,Crime,ZEE5,English,3,6,0,YouTube Drama Lovers
+SNU1737,Biopic,Drama,Disney+ Hotstar,English,1,7,1,Netflix Drama Lovers
+SNU1738,Comedy,Sitcom,YouTube,Hindi,1,0,0,YouTube Drama Lovers
+SNU1739,Documentary,Anime,YouTube,Kannada,3,7,0,YouTube Drama Lovers
+SNU1740,Comedy,Drama,Netflix,Other,0,10,1,Netflix Drama Lovers
+SNU1741,Romance,Drama,Netflix,Hindi,0,10,1,Netflix Drama Lovers
+SNU1742,Animation,Historical,SonyLIV,English,0,0,0,YouTube Drama Lovers
+SNU1743,Comedy,Teen,YouTube,Kannada,3,7,0,YouTube Drama Lovers
+SNU1744,Sci-Fi,Anime,Netflix,English,2,7,1,Netflix Drama Lovers
+SNU1745,Drama,Crime,SonyLIV,Hindi,0,5,0,YouTube Drama Lovers
+SNU1746,Crime,Historical,Prime Video,Hindi,1,5,0,YouTube Drama Lovers
+SNU1747,Action,Fantasy,Disney+ Hotstar,English,1,8,1,Netflix Drama Lovers
+SNU1748,Sci-Fi,Teen,JioCinema,Hindi,0,1,0,YouTube Drama Lovers
+SNU1749,Comedy,Drama,Netflix,English,0,6,1,Netflix Drama Lovers
+SNU1750,Drama,Drama,Netflix,English,1,0,0,YouTube Drama Lovers
+SNU1751,Drama,Sitcom,Netflix,Bengali,1,4,0,YouTube Drama Lovers
+SNU1752,Documentary,Sitcom,YouTube,Malayalam,2,0,0,YouTube Drama Lovers
+SNU1753,Comedy,Sitcom,Prime Video,English,3,8,1,Netflix Drama Lovers
+SNU1754,Drama,Sitcom,Netflix,English,2,4,0,YouTube Drama Lovers
+SNU1755,Drama,Crime,YouTube,Malayalam,0,3,0,YouTube Drama Lovers
+SNU1756,Romance,Anime,Netflix,English,0,14,1,Netflix Drama Lovers
+SNU1757,Drama,Fantasy,Netflix,Hindi,2,4,0,YouTube Drama Lovers
+SNU1758,Comedy,K-Drama,JioCinema,English,1,2,0,YouTube Drama Lovers
+SNU1759,Drama,Crime,Prime Video,Tamil,1,7,1,Netflix Drama Lovers
+SNU1760,Drama,Drama,Netflix,Bengali,2,7,1,Netflix Drama Lovers
+SNU1761,Romance,Anime,Netflix,English,2,0,0,YouTube Drama Lovers
+SNU1762,Drama,Historical,Disney+ Hotstar,Hindi,2,0,0,YouTube Drama Lovers
+SNU1763,Drama,Teen,SonyLIV,Hindi,0,7,1,Netflix Drama Lovers
+SNU1764,Drama,Fantasy,Disney+ Hotstar,English,0,7,1,Netflix Drama Lovers
+SNU1765,Comedy,Historical,ZEE5,Tamil,2,5,0,YouTube Drama Lovers
+SNU1766,Animation,Drama,Disney+ Hotstar,English,1,7,1,Netflix Drama Lovers
+SNU1767,Action,Drama,Netflix,Other,1,11,1,Netflix Drama Lovers
+SNU1768,Drama,Historical,Prime Video,Hindi,2,5,0,YouTube Drama Lovers
+SNU1769,Sci-Fi,K-Drama,JioCinema,Marathi,2,4,0,YouTube Drama Lovers
+SNU1770,Drama,Fantasy,Netflix,Marathi,0,14,1,Netflix Drama Lovers
+SNU1771,Drama,Historical,Disney+ Hotstar,English,2,6,0,YouTube Drama Lovers
+SNU1772,Horror,Fantasy,SonyLIV,English,1,0,0,YouTube Drama Lovers
+SNU1773,Documentary,Sitcom,YouTube,English,3,12,1,Netflix Drama Lovers
+SNU1774,Sci-Fi,Crime,Netflix,English,1,2,0,YouTube Drama Lovers
+SNU1775,Sci-Fi,Crime,JioCinema,Bengali,2,6,0,YouTube Drama Lovers
+SNU1776,Drama,Anime,Netflix,English,2,4,0,YouTube Drama Lovers
+SNU1777,Action,Historical,Prime Video,Malayalam,2,4,0,YouTube Drama Lovers
+SNU1778,Romance,Fantasy,Netflix,English,0,10,1,Netflix Drama Lovers
+SNU1779,Romance,Sitcom,Netflix,English,4,13,1,Netflix Drama Lovers
+SNU1780,Animation,Crime,YouTube,Marathi,0,1,0,YouTube Drama Lovers
+SNU1781,Biopic,Teen,YouTube,Other,0,6,0,YouTube Drama Lovers
+SNU1782,Comedy,Crime,Netflix,Hindi,0,10,1,Netflix Drama Lovers
+SNU1783,Biopic,Historical,Disney+ Hotstar,Hindi,2,4,0,YouTube Drama Lovers
+SNU1784,Action,Drama,Disney+ Hotstar,Hindi,0,0,0,YouTube Drama Lovers
+SNU1785,Comedy,Sitcom,YouTube,Other,1,5,0,YouTube Drama Lovers
+SNU1786,Drama,Drama,Disney+ Hotstar,Kannada,3,4,0,YouTube Drama Lovers
+SNU1787,Action,Crime,Prime Video,Malayalam,1,3,0,YouTube Drama Lovers
+SNU1788,Drama,Fantasy,Netflix,English,1,2,0,YouTube Drama Lovers
+SNU1789,Documentary,K-Drama,YouTube,English,2,9,1,Netflix Drama Lovers
+SNU1790,Comedy,Sitcom,YouTube,English,0,8,1,Netflix Drama Lovers
+SNU1791,Comedy,Fantasy,Netflix,Marathi,3,11,1,Netflix Drama Lovers
+SNU1792,Animation,K-Drama,YouTube,Hindi,3,15,1,Netflix Drama Lovers
+SNU1793,Action,Sitcom,Netflix,English,0,6,1,Netflix Drama Lovers
+SNU1794,Sci-Fi,Sitcom,Netflix,English,1,7,1,Netflix Drama Lovers
+SNU1795,Crime,Crime,Prime Video,English,2,7,1,Netflix Drama Lovers
+SNU1796,Comedy,Fantasy,Netflix,English,1,13,1,Netflix Drama Lovers
+SNU1797,Romance,Drama,Netflix,Tamil,0,6,1,Netflix Drama Lovers
+SNU1798,Documentary,Crime,YouTube,English,2,3,0,YouTube Drama Lovers
+SNU1799,Action,Historical,Prime Video,Marathi,3,7,0,YouTube Drama Lovers
+SNU1800,Romance,Crime,Netflix,Other,1,10,1,Netflix Drama Lovers
+SNU1801,Drama,Historical,Prime Video,English,2,10,1,Netflix Drama Lovers
+SNU1802,Drama,Drama,Netflix,English,3,4,0,YouTube Drama Lovers
+SNU1803,Biopic,Sitcom,YouTube,Hindi,3,2,0,YouTube Drama Lovers
+SNU1804,Action,Historical,Prime Video,English,0,11,1,Netflix Drama Lovers
+SNU1805,Action,Drama,Netflix,English,1,11,1,Netflix Drama Lovers
+SNU1806,Comedy,Sitcom,Netflix,Other,0,5,1,Netflix Drama Lovers
+SNU1807,Animation,K-Drama,YouTube,Hindi,0,4,0,YouTube Drama Lovers
+SNU1808,Comedy,Crime,Netflix,English,0,10,1,Netflix Drama Lovers
+SNU1809,Drama,Drama,Netflix,Bengali,4,10,1,Netflix Drama Lovers
+SNU1810,Action,Drama,Netflix,English,3,4,0,YouTube Drama Lovers
+SNU1811,Action,Crime,Prime Video,English,1,3,0,YouTube Drama Lovers
+SNU1812,Biopic,Sitcom,YouTube,English,1,6,0,YouTube Drama Lovers
+SNU1813,Comedy,Drama,Netflix,Hindi,0,11,1,Netflix Drama Lovers
+SNU1814,Drama,Historical,ZEE5,English,3,8,1,Netflix Drama Lovers
+SNU1815,Comedy,Sitcom,Disney+ Hotstar,Malayalam,1,2,0,YouTube Drama Lovers
+SNU1816,Biopic,Drama,Prime Video,Hindi,0,10,1,Netflix Drama Lovers
+SNU1817,Comedy,Drama,Netflix,English,0,11,1,Netflix Drama Lovers
+SNU1818,Crime,Drama,Prime Video,Bengali,1,8,1,Netflix Drama Lovers
+SNU1819,Animation,Historical,ZEE5,Hindi,2,8,1,Netflix Drama Lovers
+SNU1820,Crime,Drama,Prime Video,English,2,8,1,Netflix Drama Lovers
+SNU1821,Comedy,Sitcom,YouTube,Hindi,3,9,1,Netflix Drama Lovers
+SNU1822,Comedy,Anime,Netflix,English,3,4,0,YouTube Drama Lovers
+SNU1823,Animation,K-Drama,YouTube,Telugu,1,8,1,Netflix Drama Lovers
+SNU1824,Drama,Crime,Prime Video,Kannada,1,3,0,YouTube Drama Lovers
+SNU1825,Sci-Fi,Crime,Netflix,Hindi,1,11,1,Netflix Drama Lovers
+SNU1826,Action,Fantasy,Disney+ Hotstar,English,0,0,0,YouTube Drama Lovers
+SNU1827,Drama,Crime,Netflix,Hindi,1,0,0,YouTube Drama Lovers
+SNU1828,Animation,Crime,JioCinema,English,1,6,0,YouTube Drama Lovers
+SNU1829,Biopic,Fantasy,Disney+ Hotstar,English,2,0,0,YouTube Drama Lovers
+SNU1830,Thriller,Historical,JioCinema,English,0,2,0,YouTube Drama Lovers
+SNU1831,Comedy,Sitcom,Prime Video,English,0,13,1,Netflix Drama Lovers
+SNU1832,Drama,K-Drama,YouTube,Hindi,1,4,0,YouTube Drama Lovers
+SNU1833,Sci-Fi,Crime,Netflix,English,2,17,1,Netflix Drama Lovers
+SNU1834,Sci-Fi,Sitcom,JioCinema,Malayalam,2,2,0,YouTube Drama Lovers
+SNU1835,Action,Drama,Disney+ Hotstar,English,1,0,0,YouTube Drama Lovers
+SNU1836,Biopic,Drama,Prime Video,Other,1,5,0,YouTube Drama Lovers
+SNU1837,Comedy,Crime,YouTube,English,1,0,0,YouTube Drama Lovers
+SNU1838,Animation,Teen,YouTube,Hindi,1,7,0,YouTube Drama Lovers
+SNU1839,Action,Crime,Prime Video,English,4,6,0,YouTube Drama Lovers
+SNU1840,Drama,Sitcom,Netflix,English,2,14,1,Netflix Drama Lovers
+SNU1841,Animation,Crime,SonyLIV,Hindi,3,6,0,YouTube Drama Lovers
+SNU1842,Comedy,Drama,Netflix,English,1,11,1,Netflix Drama Lovers
+SNU1843,Animation,Crime,ZEE5,English,3,13,1,Netflix Drama Lovers
+SNU1844,Sci-Fi,Drama,Netflix,Hindi,1,2,0,YouTube Drama Lovers
+SNU1845,Animation,Historical,Disney+ Hotstar,Kannada,0,0,0,YouTube Drama Lovers
+SNU1846,Action,Sitcom,Prime Video,Telugu,6,8,0,YouTube Drama Lovers
+SNU1847,Romance,Sitcom,Netflix,Hindi,0,3,0,YouTube Drama Lovers
+SNU1848,Comedy,Anime,Netflix,English,2,5,0,YouTube Drama Lovers
+SNU1849,Sci-Fi,Drama,Netflix,English,0,1,0,YouTube Drama Lovers
+SNU1850,Action,Drama,Netflix,English,1,8,1,Netflix Drama Lovers
+SNU1851,Comedy,Sitcom,YouTube,Telugu,3,4,0,YouTube Drama Lovers
+SNU1852,Comedy,Crime,YouTube,English,1,1,0,YouTube Drama Lovers
+SNU1853,Sci-Fi,Drama,Netflix,Kannada,2,10,1,Netflix Drama Lovers
+SNU1854,Animation,K-Drama,SonyLIV,English,0,7,1,Netflix Drama Lovers
+SNU1855,Animation,K-Drama,YouTube,English,2,0,0,YouTube Drama Lovers
+SNU1856,Action,Drama,Prime Video,Hindi,0,0,0,YouTube Drama Lovers
+SNU1857,Crime,Historical,Prime Video,Telugu,2,5,0,YouTube Drama Lovers
+SNU1858,Drama,Sitcom,YouTube,English,0,0,0,YouTube Drama Lovers
+SNU1859,Crime,Drama,Prime Video,English,2,9,1,Netflix Drama Lovers
+SNU1860,Action,Drama,Netflix,Tamil,2,11,1,Netflix Drama Lovers
+SNU1861,Horror,Historical,SonyLIV,Hindi,1,4,0,YouTube Drama Lovers
+SNU1862,Sci-Fi,Sitcom,JioCinema,English,1,7,1,Netflix Drama Lovers
+SNU1863,Drama,Sitcom,Prime Video,English,3,14,1,Netflix Drama Lovers
+SNU1864,Documentary,Crime,SonyLIV,Hindi,1,4,0,YouTube Drama Lovers
+SNU1865,Drama,Crime,Netflix,English,3,8,1,Netflix Drama Lovers
+SNU1866,Action,Crime,Prime Video,Hindi,4,7,0,YouTube Drama Lovers
+SNU1867,Thriller,Fantasy,JioCinema,Kannada,3,1,0,YouTube Drama Lovers
+SNU1868,Crime,Historical,Prime Video,English,1,14,1,Netflix Drama Lovers
+SNU1869,Comedy,Drama,Netflix,Tamil,0,11,1,Netflix Drama Lovers
+SNU1870,Animation,Sitcom,YouTube,English,1,6,0,YouTube Drama Lovers
+SNU1871,Drama,Crime,Netflix,Hindi,2,18,1,Netflix Drama Lovers
+SNU1872,Animation,Sitcom,YouTube,Marathi,2,7,0,YouTube Drama Lovers
+SNU1873,Action,Crime,Netflix,Hindi,2,9,1,Netflix Drama Lovers
+SNU1874,Action,Fantasy,Netflix,English,2,12,1,Netflix Drama Lovers
+SNU1875,Action,Fantasy,Netflix,English,1,3,0,YouTube Drama Lovers
+SNU1876,Biopic,Crime,Prime Video,Hindi,1,6,0,YouTube Drama Lovers
+SNU1877,Biopic,Teen,YouTube,English,1,0,0,YouTube Drama Lovers
+SNU1878,Drama,Historical,Prime Video,English,0,9,1,Netflix Drama Lovers
+SNU1879,Comedy,Crime,Netflix,Malayalam,2,4,0,YouTube Drama Lovers
+SNU1880,Comedy,Historical,Disney+ Hotstar,Hindi,2,3,0,YouTube Drama Lovers
+SNU1881,Romance,Crime,Netflix,English,2,7,1,Netflix Drama Lovers
+SNU1882,Biopic,K-Drama,YouTube,Malayalam,3,4,0,YouTube Drama Lovers
+SNU1883,Drama,Sitcom,Disney+ Hotstar,English,0,0,0,YouTube Drama Lovers
+SNU1884,Documentary,Historical,SonyLIV,English,2,4,0,YouTube Drama Lovers
+SNU1885,Action,Drama,Disney+ Hotstar,English,1,5,0,YouTube Drama Lovers
+SNU1886,Documentary,K-Drama,YouTube,Kannada,0,0,0,YouTube Drama Lovers
+SNU1887,Crime,Drama,Prime Video,English,4,9,1,Netflix Drama Lovers
+SNU1888,Drama,Historical,Prime Video,English,1,6,1,Netflix Drama Lovers
+SNU1889,Romance,Crime,Netflix,English,5,6,0,YouTube Drama Lovers
+SNU1890,Drama,Drama,Netflix,Bengali,2,10,1,Netflix Drama Lovers
+SNU1891,Biopic,Drama,Disney+ Hotstar,Marathi,2,4,0,YouTube Drama Lovers
+SNU1892,Comedy,Drama,Netflix,Other,2,9,1,Netflix Drama Lovers
+SNU1893,Drama,Historical,Prime Video,Bengali,1,7,1,Netflix Drama Lovers
+SNU1894,Comedy,Drama,Disney+ Hotstar,Hindi,2,0,0,YouTube Drama Lovers
+SNU1895,Animation,Teen,YouTube,Bengali,1,4,0,YouTube Drama Lovers
+SNU1896,Biopic,Sitcom,Prime Video,Hindi,1,8,1,Netflix Drama Lovers
+SNU1897,Drama,Crime,Netflix,English,1,8,1,Netflix Drama Lovers
+SNU1898,Comedy,Crime,Netflix,English,1,2,0,YouTube Drama Lovers
+SNU1899,Biopic,Historical,Prime Video,English,0,7,1,Netflix Drama Lovers
+SNU1900,Comedy,Historical,Prime Video,Marathi,0,7,1,Netflix Drama Lovers
+SNU1901,Action,Fantasy,Disney+ Hotstar,Kannada,2,8,1,Netflix Drama Lovers
+SNU1902,Action,Sitcom,Netflix,Hindi,4,2,0,YouTube Drama Lovers
+SNU1903,Animation,Crime,YouTube,English,0,0,0,YouTube Drama Lovers
+SNU1904,Sci-Fi,Anime,SonyLIV,English,3,5,0,YouTube Drama Lovers
+SNU1905,Action,Fantasy,Netflix,Hindi,2,9,1,Netflix Drama Lovers
+SNU1906,Biopic,K-Drama,JioCinema,Bengali,1,3,0,YouTube Drama Lovers
+SNU1907,Romance,Sitcom,Netflix,Telugu,1,5,0,YouTube Drama Lovers
+SNU1908,Action,Historical,Prime Video,English,1,5,0,YouTube Drama Lovers
+SNU1909,Romance,Fantasy,SonyLIV,Hindi,3,7,0,YouTube Drama Lovers
+SNU1910,Crime,Crime,Prime Video,Other,4,6,0,YouTube Drama Lovers
+SNU1911,Drama,Crime,Netflix,Hindi,2,12,1,Netflix Drama Lovers
+SNU1912,Drama,Historical,Prime Video,Bengali,2,6,0,YouTube Drama Lovers
+SNU1913,Documentary,Anime,YouTube,English,3,0,0,YouTube Drama Lovers
+SNU1914,Action,Sitcom,Netflix,Hindi,2,3,0,YouTube Drama Lovers
+SNU1915,Crime,Crime,Prime Video,English,1,14,1,Netflix Drama Lovers
+SNU1916,Drama,Historical,Disney+ Hotstar,English,2,7,0,YouTube Drama Lovers
+SNU1917,Action,Crime,Netflix,English,0,4,0,YouTube Drama Lovers
+SNU1918,Romance,Crime,JioCinema,English,0,1,0,YouTube Drama Lovers
+SNU1919,Action,Sitcom,Disney+ Hotstar,Marathi,1,7,1,Netflix Drama Lovers
+SNU1920,Documentary,K-Drama,YouTube,Hindi,0,8,1,Netflix Drama Lovers
+SNU1921,Documentary,Teen,YouTube,Kannada,1,6,0,YouTube Drama Lovers
+SNU1922,Comedy,Fantasy,Netflix,Hindi,2,15,1,Netflix Drama Lovers
+SNU1923,Drama,Crime,Prime Video,English,2,4,0,YouTube Drama Lovers
+SNU1924,Sci-Fi,Drama,Netflix,Kannada,0,7,1,Netflix Drama Lovers
+SNU1925,Comedy,Sitcom,Netflix,English,0,8,1,Netflix Drama Lovers
+SNU1926,Action,Historical,Disney+ Hotstar,English,3,3,0,YouTube Drama Lovers
+SNU1927,Action,Crime,Netflix,English,4,7,0,YouTube Drama Lovers
+SNU1928,Comedy,Crime,Netflix,Hindi,2,9,1,Netflix Drama Lovers
+SNU1929,Action,Sitcom,Netflix,English,0,5,1,Netflix Drama Lovers
+SNU1930,Thriller,Anime,JioCinema,Telugu,3,0,0,YouTube Drama Lovers
+SNU1931,Drama,K-Drama,YouTube,Hindi,1,3,0,YouTube Drama Lovers
+SNU1932,Documentary,Anime,SonyLIV,Bengali,0,1,0,YouTube Drama Lovers
+SNU1933,Comedy,Anime,SonyLIV,Telugu,0,7,1,Netflix Drama Lovers
+SNU1934,Crime,Drama,Prime Video,English,3,0,0,YouTube Drama Lovers
+SNU1935,Romance,Crime,Netflix,English,3,13,1,Netflix Drama Lovers
+SNU1936,Animation,Teen,YouTube,English,2,2,0,YouTube Drama Lovers
+SNU1937,Comedy,Drama,Prime Video,English,1,8,1,Netflix Drama Lovers
+SNU1938,Biopic,Drama,Prime Video,English,2,17,1,Netflix Drama Lovers
+SNU1939,Action,Fantasy,Disney+ Hotstar,English,2,4,0,YouTube Drama Lovers
+SNU1940,Drama,Crime,YouTube,English,0,0,0,YouTube Drama Lovers
+SNU1941,Sci-Fi,Anime,SonyLIV,English,5,4,0,YouTube Drama Lovers
+SNU1942,Biopic,Sitcom,YouTube,English,0,4,0,YouTube Drama Lovers
+SNU1943,Biopic,K-Drama,ZEE5,English,3,2,0,YouTube Drama Lovers
+SNU1944,Drama,Drama,Disney+ Hotstar,English,2,0,0,YouTube Drama Lovers
+SNU1945,Drama,Anime,YouTube,English,3,6,0,YouTube Drama Lovers
+SNU1946,Crime,Historical,Prime Video,English,3,2,0,YouTube Drama Lovers
+SNU1947,Biopic,Teen,ZEE5,English,1,1,0,YouTube Drama Lovers
+SNU1948,Drama,Drama,Disney+ Hotstar,English,0,2,0,YouTube Drama Lovers
+SNU1949,Drama,Sitcom,Prime Video,Hindi,0,0,0,YouTube Drama Lovers
+SNU1950,Comedy,Crime,Prime Video,English,3,9,1,Netflix Drama Lovers
+SNU1951,Comedy,Sitcom,Netflix,English,3,4,0,YouTube Drama Lovers
+SNU1952,Comedy,Drama,Netflix,Other,0,0,0,YouTube Drama Lovers
+SNU1953,Drama,Fantasy,Disney+ Hotstar,English,1,3,0,YouTube Drama Lovers
+SNU1954,Comedy,Fantasy,SonyLIV,English,1,4,0,YouTube Drama Lovers
+SNU1955,Comedy,Drama,Netflix,Other,0,10,1,Netflix Drama Lovers
+SNU1956,Action,Sitcom,Disney+ Hotstar,English,2,6,0,YouTube Drama Lovers
+SNU1957,Romance,Drama,Netflix,Malayalam,2,4,0,YouTube Drama Lovers
+SNU1958,Drama,Drama,Netflix,Bengali,2,7,1,Netflix Drama Lovers
+SNU1959,Drama,Crime,Prime Video,Hindi,2,15,1,Netflix Drama Lovers
+SNU1960,Comedy,Sitcom,Netflix,English,3,9,1,Netflix Drama Lovers
+SNU1961,Crime,Sitcom,Prime Video,Hindi,1,10,1,Netflix Drama Lovers
+SNU1962,Drama,Sitcom,Disney+ Hotstar,Bengali,1,0,0,YouTube Drama Lovers
+SNU1963,Comedy,Sitcom,Netflix,Hindi,0,9,1,Netflix Drama Lovers
+SNU1964,Action,Sitcom,Prime Video,Hindi,2,15,1,Netflix Drama Lovers
+SNU1965,Action,Sitcom,Netflix,English,0,4,0,YouTube Drama Lovers
+SNU1966,Action,Crime,Netflix,English,0,10,1,Netflix Drama Lovers
+SNU1967,Drama,Historical,Prime Video,Bengali,1,15,1,Netflix Drama Lovers
+SNU1968,Action,Fantasy,Disney+ Hotstar,English,2,0,0,YouTube Drama Lovers
+SNU1969,Romance,Drama,Netflix,Bengali,1,5,0,YouTube Drama Lovers
+SNU1970,Drama,Historical,Prime Video,English,2,2,0,YouTube Drama Lovers
+SNU1971,Drama,Fantasy,Netflix,English,1,7,1,Netflix Drama Lovers
+SNU1972,Romance,Drama,Netflix,English,1,9,1,Netflix Drama Lovers
+SNU1973,Romance,Drama,Netflix,Hindi,1,15,1,Netflix Drama Lovers
+SNU1974,Biopic,Sitcom,Disney+ Hotstar,Hindi,1,3,0,YouTube Drama Lovers
+SNU1975,Comedy,Crime,Prime Video,English,2,1,0,YouTube Drama Lovers
+SNU1976,Drama,Drama,Disney+ Hotstar,English,2,12,1,Netflix Drama Lovers
+SNU1977,Action,Sitcom,Netflix,English,0,7,1,Netflix Drama Lovers
+SNU1978,Drama,Crime,Prime Video,Bengali,3,7,0,YouTube Drama Lovers
+SNU1979,Romance,Fantasy,Netflix,English,0,4,0,YouTube Drama Lovers
+SNU1980,Documentary,Anime,YouTube,Hindi,1,4,0,YouTube Drama Lovers
+SNU1981,Romance,Anime,SonyLIV,English,4,0,0,YouTube Drama Lovers
+SNU1982,Romance,Fantasy,Netflix,English,1,7,1,Netflix Drama Lovers
+SNU1983,Crime,Drama,Prime Video,English,2,5,0,YouTube Drama Lovers
+SNU1984,Drama,Historical,Disney+ Hotstar,English,1,5,0,YouTube Drama Lovers
+SNU1985,Animation,Teen,YouTube,English,0,7,1,Netflix Drama Lovers
+SNU1986,Romance,Anime,Netflix,English,0,5,1,Netflix Drama Lovers
+SNU1987,Comedy,Crime,YouTube,English,2,7,0,YouTube Drama Lovers
+SNU1988,Action,Crime,Prime Video,Hindi,3,8,1,Netflix Drama Lovers
+SNU1989,Drama,Sitcom,YouTube,Kannada,0,11,1,Netflix Drama Lovers
+SNU1990,Crime,Historical,Prime Video,Tamil,0,9,1,Netflix Drama Lovers
+SNU1991,Romance,Crime,JioCinema,Bengali,1,0,0,YouTube Drama Lovers
+SNU1992,Comedy,Crime,Netflix,English,2,9,1,Netflix Drama Lovers
+SNU1993,Drama,Crime,JioCinema,English,1,2,0,YouTube Drama Lovers
+SNU1994,Sci-Fi,Drama,Netflix,Bengali,0,11,1,Netflix Drama Lovers
+SNU1995,Romance,Drama,Netflix,Hindi,1,8,1,Netflix Drama Lovers
+SNU1996,Drama,Anime,Netflix,English,1,12,1,Netflix Drama Lovers
+SNU1997,Documentary,Teen,ZEE5,Malayalam,1,0,0,YouTube Drama Lovers
+SNU1998,Action,Drama,Disney+ Hotstar,Malayalam,3,0,0,YouTube Drama Lovers
+SNU1999,Comedy,Anime,ZEE5,Marathi,0,7,1,Netflix Drama Lovers

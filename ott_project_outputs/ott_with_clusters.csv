@@ -1,0 +1,112 @@
+student_id,movie_genre_top1,series_genre_top1,ott_top1,content_lang_top1,binge_freq_per_week,screen_time_movies_series_hours_per_week,cluster
+SNU1,Horror,Historical,JioCinema,Kannada,4.0,2.0,0
+SNU2,Scie-fi,Crime,Netflix,Others,2.0,40.0,1
+SNU3,Drama,Fantasy,Netflix,English,3.0,10.0,0
+SNU4,Scie-fi,Historical,YouTube,Hindi,2.0,3.0,0
+SNU5,Action,Crime,Netflix,Hindi,3.0,10.0,0
+SNU6,Action,Crime,Netflix,Hindi,3.0,14.0,0
+SNU7,Comedy,Historical,YouTube,Hindi,1.0,7.0,0
+SNU8,Thriller,Anime,Netflix,Bengali,1.0,3.0,0
+SNU9,Animation,Anime,YouTube,Others,4.0,30.0,1
+SNU10,Comedy,Crime,Netflix,Hindi,2.0,8.5,0
+SNU11,Scie-fi,Anime,Netflix,English,1.0,40.0,1
+SNU12,Thriller,Crime,Disney + Hotstar,English,1.0,5.0,0
+SNU13,Action,Anime,Netflix,English,4.0,25.0,1
+SNU14,Comedy,Anime,YouTube,Hindi,4.0,25.0,1
+SNU15,Thriller,Crime,Netflix,English,3.0,10.0,0
+SNU16,Drama,Crime,Netflix,English,6.0,30.0,1
+SNU17,Horror,K-Drama,Netflix,English,2.0,12.5,0
+SNU18,Animation,Anime,JioCinema,English,2.0,30.0,1
+SNU19,Animation,Anime,YouTube,Bengali,3.0,21.0,0
+SNU20,Horror,Crime,Netflix,English,5.0,3.0,1
+SNU21,Drama,K-Drama,Prime Video,English,4.0,7.0,0
+SNU22,Thriller,Fantasy,Netflix,Hindi,5.0,25.0,1
+SNU23,Action,Fantasy,Prime Video,Hindi,2.0,3.0,0
+SNU24,Action,Crime,Netflix,English,2.0,10.0,0
+SNU25,Thriller,Crime,Netflix,English,5.0,27.5,1
+SNU26,Thriller,Teen,Disney + Hotstar,Hindi,5.0,3.0,0
+SNU27,Drama,K-Drama,Netflix,English,2.0,7.5,0
+SNU28,Romance,K-Drama,Netflix,English,3.0,12.0,0
+SNU29,Thriller,Crime,Prime Video,Hindi,3.0,14.0,0
+SNU30,Romance,Fantasy,Netflix,Bengali,5.0,40.0,1
+SNU31,Action,Crime,Netflix,English,2.0,10.0,0
+SNU32,Comedy,Fantasy,Netflix,English,5.0,35.0,1
+SNU33,Thriller,Crime,YouTube,Others,3.0,10.0,0
+SNU34,Romance,Teen,Netflix,English,7.0,50.0,1
+SNU35,Action,Crime,Netflix,English,2.0,5.0,0
+SNU36,Thriller,Crime,Netflix,English,2.0,5.0,0
+SNU37,Horror,Historical,Disney + Hotstar,Hindi,1.0,5.0,0
+SNU38,Thriller,Crime,Netflix,Bengali,5.0,16.0,1
+SNU39,Thriller,Crime,YouTube,Bengali,2.0,20.0,0
+SNU40,Animation,Historical,JioCinema,English,4.0,2.0,0
+SNU41,Action,Crime,Netflix,Hindi,2.0,15.0,0
+SNU42,Thriller,Fantasy,Netflix,English,2.0,10.0,0
+SNU43,Romance,Fantasy,Disney + Hotstar,Hindi,2.0,4.0,0
+SNU44,Romance,Fantasy,Netflix,English,3.0,30.0,1
+SNU45,Thriller,Crime,Netflix,Bengali,3.0,15.0,0
+SNU46,Action,Crime,Disney + Hotstar,Hindi,4.0,24.0,1
+SNU47,Horror,Crime,Netflix,English,5.0,20.0,1
+SNU48,Action,Crime,Netflix,English,3.0,10.0,0
+SNU49,Action,Anime,YouTube,Bengali,0.0,20.0,0
+SNU50,Horror,Anime,Netflix,English,7.0,35.0,1
+SNU51,Thriller,Anime,YouTube,Hindi,0.0,4.0,0
+SNU52,Scie-fi,Crime,Netflix,Hindi,0.0,2.0,0
+SNU53,Thriller,Anime,Netflix,Bengali,2.0,4.0,0
+SNU54,Thriller,Crime,YouTube,Hindi,1.0,10.0,0
+SNU55,Drama,Crime,Netflix,Hindi,3.0,30.0,1
+SNU56,Action,Historical,Netflix,Hindi,5.0,20.0,1
+SNU57,Animation,Anime,YouTube,English,4.0,14.0,1
+SNU58,Action,Historical,YouTube,English,0.0,1.0,0
+SNU59,Animation,Anime,Prime Video,Bengali,2.0,24.0,0
+SNU60,Thriller,Crime,Disney + Hotstar,Hindi,1.0,3.0,0
+SNU61,Horror,Historical,YouTube,Bengali,1.0,1.0,0
+SNU62,Thriller,Crime,Netflix,Hindi,1.0,5.0,0
+SNU63,Scie-fi,Anime,Disney + Hotstar,English,0.0,0.0,0
+SNU64,Comedy,Crime,Netflix,Bengali,2.0,10.0,0
+SNU65,Action,Crime,YouTube,Hindi,0.0,5.0,0
+SNU66,Romance,Fantasy,Netflix,Hindi,1.0,2.0,0
+SNU67,Thriller,Historical,Netflix,Tamil,3.0,20.0,0
+SNU68,Scie-fi,Crime,Netflix,English,2.0,20.0,0
+SNU69,Scie-fi,Fantasy,Disney + Hotstar,English,2.0,10.0,0
+SNU70,Action,Historical,Disney + Hotstar,English,2.0,10.0,0
+SNU71,Comedy,Anime,YouTube,Hindi,2.0,9.0,0
+SNU72,Action,Crime,Netflix,English,1.0,5.0,0
+SNU73,Action,Fantasy,YouTube,Bengali,0.0,6.0,0
+SNU74,Romance,Crime,YouTube,Bengali,4.0,7.0,0
+SNU75,Scie-fi,Anime,Disney + Hotstar,English,0.0,0.0,0
+SNU76,Documentary,Crime,Netflix,English,0.0,2.0,0
+SNU77,Action,Crime,Netflix,English,7.0,40.0,1
+SNU78,Comedy,Historical,Zee5,Hindi,1.0,2.0,0
+SNU79,Romance,Crime,Prime Video,English,6.0,25.0,1
+SNU80,Thriller,Crime,Prime Video,English,3.0,15.0,0
+SNU81,Thriller,Crime,Netflix,English,1.0,30.0,0
+SNU82,Scie-fi,Fantasy,Netflix,Hindi,3.0,28.0,1
+SNU83,Thriller,Crime,Netflix,Bengali,0.0,4.5,0
+SNU84,Action,Historical,Netflix,Bengali,3.0,10.0,0
+SNU85,Thriller,Crime,Netflix,Hindi,1.0,10.0,0
+SNU86,Thriller,Crime,JioCinema,Hindi,1.0,6.0,0
+SNU87,Action,Historical,YouTube,Hindi,2.0,54.0,1
+SNU88,Romance,Historical,Netflix,English,5.0,30.0,1
+SNU89,Thriller,Crime,Netflix,English,0.0,1.0,0
+SNU90,Thriller,Fantasy,Netflix,English,0.0,14.0,0
+SNU91,Comedy,Siticom,Netflix,English,3.0,27.0,1
+SNU92,Scie-fi,Anime,Netflix,Hindi,1.0,3.0,0
+SNU93,Comedy,Anime,YouTube,English,2.0,20.0,0
+SNU94,Scie-fi,Anime,Netflix,English,0.0,5.0,0
+SNU95,Action,Crime,Prime Video,Hindi,5.0,10.0,1
+SNU96,Comedy,Siticom,Prime Video,Hindi,5.0,15.0,1
+SNU97,Action,Crime,Netflix,Hindi,2.0,10.0,0
+SNU98,Horror,Crime,Netflix,English,5.0,12.0,1
+SNU99,Horror,Siticom,Prime Video,English,7.0,30.0,1
+SNU100,Action,Crime,Netflix,English,7.0,30.0,1
+SNU101,Romance,Fantasy,Netflix,Bengali,2.0,5.0,0
+SNU102,Comedy,Crime,Prime Video,Hindi,0.0,3.5,0
+SNU103,Thriller,Crime,YouTube,Hindi,4.0,6.0,0
+SNU104,Thriller,Historical,YouTube,Bengali,1.0,10.0,0
+SNU105,Action,Crime,Netflix,English,2.0,30.0,1
+SNU106,Comedy,Teen,Netflix,English,5.0,15.0,1
+SNU107,Scie-fi,Crime,Netflix,Bengali,0.0,1.0,0
+SNU108,Action,Historical,YouTube,Hindi,2.0,5.0,0
+SNU109,Horror,Anime,YouTube,Bengali,4.0,30.0,1
+SNU110,Thriller,Crime,Netflix,Hindi,4.0,10.0,0
+SNU111,Action,Anime,Netflix,English,7.0,120.0,1
